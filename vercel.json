@@ -1,0 +1,16 @@
+{
+  "cleanUrls": false,
+  "rewrites": [
+    { "source": "/games/pinball/policy", "destination": "/games/pinball/privacy.html" }
+  ],
+  "redirects": [
+    { "source": "/games/pinball", "destination": "https://www.horebdigitalnetwork.com/games/pinball/", "permanent": false },
+    { "source": "/games/pinball/", "destination": "https://www.horebdigitalnetwork.com/games/pinball/", "permanent": false },
+    { "source": "/about", "destination": "https://www.horebdigitalnetwork.com/about", "permanent": false },
+    { "source": "/projects", "destination": "https://www.horebdigitalnetwork.com/projects", "permanent": false },
+    { "source": "/project/:id", "destination": "https://www.horebdigitalnetwork.com/project/:id", "permanent": false },
+    { "source": "/disciplines", "destination": "https://www.horebdigitalnetwork.com/disciplines", "permanent": false },
+    { "source": "/disciplines/:slug", "destination": "https://www.horebdigitalnetwork.com/disciplines/:slug", "permanent": false },
+    { "source": "/contact", "destination": "https://www.horebdigitalnetwork.com/contact", "permanent": false }
+  ]
+}

@@ -1,881 +1,338 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Horeb Digital Network Inc. | Film & Production House</title>
-  <meta name="description" content="Horeb Digital Network Inc. — Award-winning film, video production, post-production, and digital media company. We craft stories that move the world." />
-  <meta property="og:title" content="Horeb Digital Network Inc. | Film & Production House" />
-  <meta property="og:description" content="Award-winning film, video production, post-production, and digital media company." />
-  <meta property="og:url" content="https://www.horebdigitalnetwork.com" />
-  <meta property="og:type" content="website" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Olusola S. Adeaga Ministries</title>
+<meta name="description" content="Official site of Olusola S. Adeaga Ministries: preacher, apostolic and prophetic teacher, author and gospel filmmaker based in Texas, ministering worldwide.">
+<link rel="icon" href="images/olusola-headshot.jpg">
+<meta name="x-page-summary" content="A ministry website for an apostolic and prophetic teacher, preacher, author and gospel filmmaker. Visitors read about the ministry and its message, see books and films, invite the minister to speak, and send prayer requests. Deep wine and gold design with an illustrated sunrise over the earth.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--wine:#4a0f1f;--wine2:#2c0712;--gold:#e8b23a;--bg:light-dark(#ffffff,#170409);--ink:light-dark(#1d1215,#f5ece6);--mute:light-dark(#5e4b50,#c9b5ad);--panel:light-dark(#f7f1ee,#24090f);--line:light-dark(#e6d9d4,#3d1520)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.08;margin:0 0 .5em}
+h2{font-size:clamp(30px,4.4vw,46px)}h3{font-size:24px}
+p{margin:0 0 1em;max-width:66ch}
+a{color:inherit}
+.band{padding:clamp(48px,7vw,104px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--gold);background:var(--gold);color:#2c0712;cursor:pointer;font-size:16px}
+.btn.ghost{background:transparent;color:inherit}
+.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
 <body>
 
-  <!-- ═══════════════════════════════════════════ CURSOR -->
-  <div class="cursor" id="cursor"></div>
-  <div class="cursor-follower" id="cursorFollower"></div>
+<style>
+header{position:sticky;top:0;z-index:10;background:var(--wine2);color:#f5ece6;border-bottom:1px solid #ffffff1a}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.brand{font-family:Marcellus,serif;font-size:20px;text-decoration:none;line-height:1.1}
+.brand small{display:block;font:600 13px "Source Sans 3",sans-serif;color:var(--gold)}
+nav{display:flex;gap:4px 20px;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:600;font-size:15px;padding:6px 0;opacity:.9}
+nav a:hover{color:var(--gold)}
+</style>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#home">Olusola S. Adeaga<small>Ministries</small></a>
+    <nav aria-label="Main">
+      <a href="#about">About</a><a href="#message">The message</a><a href="#ministry">Ministry</a><a href="#books-films">Books &amp; films</a><a href="#invite">Invite</a><a href="#prayer">Prayer</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
 
-  <!-- ═══════════════════════════════════════════ LOADER -->
-  <div class="loader" id="loader">
-    <div class="loader-inner">
-      <div class="loader-logo">
-        <span class="loader-h">H</span>
-        <span class="loader-dn">DN</span>
+<style>
+#home{background:var(--wine);color:#f8eee8;position:relative;overflow:hidden;padding-top:0;padding-bottom:0}
+#home .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:32px;align-items:center;min-height:min(86vh,720px)}
+#home h1{font-size:clamp(40px,6vw,68px);margin-bottom:.35em}
+.role{color:var(--gold);font-weight:700;font-size:18px;margin-bottom:14px}
+#home p{font-size:19px;color:#ecdcd4}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.hero-art{align-self:stretch;display:flex;align-items:center}
+.hero-art svg{width:100%;height:auto;display:block}
+@media(max-width:860px){#home .wrap{grid-template-columns:1fr;padding-top:40px;min-height:0}.hero-art{order:-1;margin:0 -16px}}
+</style>
+<section id="home" class="band">
+  <div class="wrap">
+    <div>
+      <div class="role">Preacher · Apostolic &amp; prophetic teacher · Author · Gospel filmmaker</div>
+      <h1>The power of God, made manifest in His sons</h1>
+      <p>Proclaiming the manifestation of the power of God and the restoration of all things through the global sons of Yahweh. More than three decades in ministry, based in Texas, and available wherever the gospel calls.</p>
+      <div class="cta">
+        <a class="btn" href="#invite">Invite to minister</a>
+        <a class="btn ghost" href="#prayer">Send a prayer request</a>
       </div>
-      <div class="loader-bar"><div class="loader-progress" id="loaderProgress"></div></div>
-      <p class="loader-text">Crafting Your Vision</p>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 600 520">
+        <defs>
+          <radialGradient id="sun" cx="50%" cy="58%" r="55%"><stop offset="0" stop-color="#fff4cf"/><stop offset=".35" stop-color="#f3c65a"/><stop offset="1" stop-color="#4a0f1f" stop-opacity="0"/></radialGradient>
+          <linearGradient id="earth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a1a30"/><stop offset="1" stop-color="#2c0712"/></linearGradient>
+          <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5c1426"/><stop offset="1" stop-color="#3a0a18"/></linearGradient>
+          <clipPath id="c"><rect width="600" height="520"/></clipPath>
+        </defs>
+        <g clip-path="url(#c)">
+          <circle cx="300" cy="330" r="300" fill="url(#sun)"/>
+          <g stroke="#f3c65a" stroke-opacity=".28" stroke-width="10" stroke-linecap="round">
+            <line x1="300" y1="320" x2="300" y2="30"/><line x1="300" y1="320" x2="160" y2="60"/><line x1="300" y1="320" x2="440" y2="60"/>
+            <line x1="300" y1="320" x2="50" y2="150"/><line x1="300" y1="320" x2="550" y2="150"/><line x1="300" y1="320" x2="10" y2="280"/><line x1="300" y1="320" x2="590" y2="280"/>
+          </g>
+          <circle cx="300" cy="320" r="62" fill="#fff6dc"/>
+          <path d="M0 360 Q140 300 250 345 T470 330 T600 350 V520 H0Z" fill="url(#hill)"/>
+          <path d="M-60 520 Q300 330 660 520Z" fill="url(#earth)"/>
+          <path d="M40 470 Q300 362 560 470" fill="none" stroke="#e8b23a" stroke-opacity=".7" stroke-width="2"/>
+          <path d="M110 500 Q300 405 490 500" fill="none" stroke="#e8b23a" stroke-opacity=".35" stroke-width="2"/>
+          <g fill="#1d0409">
+            <circle cx="236" cy="382" r="9"/><path d="M226 392 h20 l6 44 h-32z"/>
+            <circle cx="300" cy="372" r="10"/><path d="M289 383 h22 l7 52 h-36z"/><path d="M290 392 L262 352 l6 -4 L298 386z"/><path d="M310 392 L338 352 l-6 -4 L302 386z"/>
+            <circle cx="364" cy="382" r="9"/><path d="M354 392 h20 l6 44 h-32z"/>
+          </g>
+          <g fill="#fff6dc" opacity=".8"><circle cx="90" cy="70" r="2"/><circle cx="520" cy="96" r="2.5"/><circle cx="470" cy="40" r="1.6"/><circle cx="140" cy="140" r="1.6"/><circle cx="560" cy="200" r="1.8"/></g>
+        </g>
+      </svg>
     </div>
   </div>
+</section>
 
-  <!-- ═══════════════════════════════════════════ NAV -->
-  <nav class="nav" id="nav">
-    <div class="nav-inner">
-      <a href="#home" class="nav-logo">
-        <div class="logo-mark">
-          <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <polygon points="30,4 56,18 56,42 30,56 4,42 4,18" stroke="#C9A84C" stroke-width="2" fill="none"/>
-            <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#C9A84C" font-size="18" font-family="Bebas Neue" letter-spacing="1">H</text>
-          </svg>
-        </div>
-        <div class="logo-text">
-          <span class="logo-name">Horeb Digital</span>
-          <span class="logo-sub">Network Inc.</span>
-        </div>
-      </a>
+<style>
+.verse{background:var(--gold);color:#2c0712}
+.verse .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:baseline;justify-content:space-between}
+.verse blockquote{margin:0;font-family:Marcellus,serif;font-size:clamp(22px,2.8vw,32px);line-height:1.25;max-width:900px}
+.verse cite{font-style:normal;font-weight:700;white-space:nowrap}
+</style>
+<section class="band verse" style="padding-block:40px">
+  <div class="wrap">
+    <blockquote>“For the earnest expectation of the creature waiteth for the manifestation of the sons of God.”</blockquote>
+    <cite>Romans 8:19 (KJV)</cite>
+  </div>
+</section>
 
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#process">Process</a></li>
-        <li><a href="#contact" class="nav-cta">Start a Project</a></li>
-      </ul>
-
-      <button class="nav-burger" id="burger" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:start}
+.portrait{margin:0}.portrait img{width:100%;height:auto;display:block;border-radius:18px;aspect-ratio:4/5;object-fit:cover;box-shadow:0 0 0 6px var(--gold)}
+.facts{display:grid;gap:0;border-top:2px solid var(--wine)}
+:root[data-theme=dark] .facts,.facts{border-color:light-dark(var(--wine),var(--gold))}
+.fact{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.fact b{font-family:Marcellus,serif;font-weight:400;font-size:30px;line-height:1;color:light-dark(var(--wine),var(--gold))}
+.fact span{color:var(--mute)}
+@media(max-width:980px){.about .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}.facts{grid-column:1/-1}}@media(max-width:620px){.about .wrap{grid-template-columns:1fr}.portrait{max-width:320px}}
+</style>
+<section id="about" class="band about">
+  <div class="wrap">
+    <figure class="portrait"><img src="images/olusola-headshot.jpg" width="800" height="1000" alt="Portrait of Olusola S. Adeaga" loading="lazy"></figure>
+    <div>
+      <h2>A voice for restoration, sent to the nations</h2>
+      <p>Olusola S. Adeaga is a preacher and an apostolic and prophetic teacher who has served in ministry for more than thirty years. His message is rooted in a conviction that God is still demonstrating His power, and that He is raising up sons and daughters across the earth to carry that power into every nation.</p>
+      <p>Alongside the pulpit, he ministers through the written word as an author and through the screen as a gospel filmmaker, telling stories that carry the light of the gospel to audiences a sermon may never reach.</p>
+      <p>Based in Texas, United States, he is free to travel anywhere in the world for the purpose of the gospel: churches, conferences, crusades, retreats and leadership gatherings.</p>
     </div>
-
-    <!-- Mobile Menu -->
-    <div class="mobile-menu" id="mobileMenu">
-      <ul>
-        <li><a href="#about" class="mobile-link">About</a></li>
-        <li><a href="#services" class="mobile-link">Services</a></li>
-        <li><a href="#work" class="mobile-link">Work</a></li>
-        <li><a href="#process" class="mobile-link">Process</a></li>
-        <li><a href="#contact" class="mobile-link">Start a Project</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <!-- ═══════════════════════════════════════════ HERO -->
-  <section class="hero" id="home">
-    <div class="hero-bg">
-      <div class="hero-video-overlay"></div>
-      <!-- Cinematic film-strip animated background -->
-      <div class="hero-grid"></div>
-      <div class="film-strip film-strip--left">
-        <div class="film-hole"></div><div class="film-hole"></div><div class="film-hole"></div>
-        <div class="film-hole"></div><div class="film-hole"></div><div class="film-hole"></div>
-        <div class="film-hole"></div><div class="film-hole"></div>
-      </div>
-      <div class="film-strip film-strip--right">
-        <div class="film-hole"></div><div class="film-hole"></div><div class="film-hole"></div>
-        <div class="film-hole"></div><div class="film-hole"></div><div class="film-hole"></div>
-        <div class="film-hole"></div><div class="film-hole"></div>
-      </div>
-    </div>
-
-    <div class="hero-content">
-      <div class="hero-eyebrow reveal-up">
-        <span class="eyebrow-line"></span>
-        <span>Award-Winning Film &amp; Production House</span>
-        <span class="eyebrow-line"></span>
-      </div>
-      <h1 class="hero-title reveal-up">
-        <span class="hero-title-top">Where Vision</span>
-        <span class="hero-title-accent">Meets the</span>
-        <span class="hero-title-bottom">Divine Frame</span>
-      </h1>
-      <p class="hero-sub reveal-up">
-        Horeb Digital Network Inc. — crafting cinematic stories, bold brands,<br />
-        and transformative media experiences that move the world.
-      </p>
-      <div class="hero-actions reveal-up">
-        <a href="#work" class="btn btn-primary">
-          <span>View Our Work</span>
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a>
-        <a href="#contact" class="btn btn-ghost">Start a Project</a>
-      </div>
-    </div>
-
-    <div class="hero-scroll-indicator">
-      <div class="scroll-mouse">
-        <div class="scroll-wheel"></div>
-      </div>
-      <span>Scroll</span>
-    </div>
-
-    <!-- Floating stats ticker -->
-    <div class="hero-stats">
-      <div class="stat-item">
-        <span class="stat-num" data-target="200">0</span><span class="stat-plus">+</span>
-        <span class="stat-label">Productions</span>
-      </div>
-      <div class="stat-divider"></div>
-      <div class="stat-item">
-        <span class="stat-num" data-target="15">0</span><span class="stat-plus">+</span>
-        <span class="stat-label">Awards Won</span>
-      </div>
-      <div class="stat-divider"></div>
-      <div class="stat-item">
-        <span class="stat-num" data-target="8">0</span><span class="stat-plus">+</span>
-        <span class="stat-label">Years of Excellence</span>
-      </div>
-      <div class="stat-divider"></div>
-      <div class="stat-item">
-        <span class="stat-num" data-target="50">0</span><span class="stat-plus">+</span>
-        <span class="stat-label">Global Clients</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════════════════════ MARQUEE TICKER -->
-  <div class="ticker-wrap">
-    <div class="ticker">
-      <span>Film Production</span><span class="ticker-dot">✦</span>
-      <span>Commercial Advertising</span><span class="ticker-dot">✦</span>
-      <span>Post-Production</span><span class="ticker-dot">✦</span>
-      <span>Music Videos</span><span class="ticker-dot">✦</span>
-      <span>Documentary</span><span class="ticker-dot">✦</span>
-      <span>Live Event Coverage</span><span class="ticker-dot">✦</span>
-      <span>Motion Graphics</span><span class="ticker-dot">✦</span>
-      <span>Color Grading</span><span class="ticker-dot">✦</span>
-      <span>VFX &amp; Animation</span><span class="ticker-dot">✦</span>
-      <span>Brand Films</span><span class="ticker-dot">✦</span>
-      <!-- Duplicate for seamless loop -->
-      <span>Film Production</span><span class="ticker-dot">✦</span>
-      <span>Commercial Advertising</span><span class="ticker-dot">✦</span>
-      <span>Post-Production</span><span class="ticker-dot">✦</span>
-      <span>Music Videos</span><span class="ticker-dot">✦</span>
-      <span>Documentary</span><span class="ticker-dot">✦</span>
-      <span>Live Event Coverage</span><span class="ticker-dot">✦</span>
-      <span>Motion Graphics</span><span class="ticker-dot">✦</span>
-      <span>Color Grading</span><span class="ticker-dot">✦</span>
-      <span>VFX &amp; Animation</span><span class="ticker-dot">✦</span>
-      <span>Brand Films</span><span class="ticker-dot">✦</span>
+    <div class="facts">
+      <div class="fact"><b>30+ years</b><span>in active ministry</span></div>
+      <div class="fact"><b>Texas</b><span>home base, United States</span></div>
+      <div class="fact"><b>Worldwide</b><span>available to minister in any nation</span></div>
+      <div class="fact"><b>Pulpit, page, screen</b><span>preacher, author and gospel filmmaker</span></div>
     </div>
   </div>
+</section>
 
-  <!-- ═══════════════════════════════════════════ ABOUT -->
-  <section class="about" id="about">
-    <div class="container">
-      <div class="about-grid">
-        <div class="about-visual">
-          <div class="about-image-stack">
-            <div class="about-img about-img--main">
-              <div class="img-placeholder img-placeholder--dark">
-                <div class="camera-icon">
-                  <svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="18" stroke="#C9A84C" stroke-width="2"/><circle cx="40" cy="40" r="10" stroke="#C9A84C" stroke-width="1.5" stroke-dasharray="4 2"/><rect x="10" y="24" width="60" height="40" rx="4" stroke="#C9A84C" stroke-width="2"/><path d="M26 24v-6a2 2 0 012-2h24a2 2 0 012 2v6" stroke="#C9A84C" stroke-width="2"/><circle cx="62" cy="32" r="3" fill="#C9A84C"/></svg>
-                </div>
-              </div>
-            </div>
-            <div class="about-img about-img--accent">
-              <div class="img-placeholder img-placeholder--gold">
-                <span>Since 2016</span>
-              </div>
-            </div>
-            <div class="about-award-badge">
-              <svg viewBox="0 0 60 60" fill="none"><polygon points="30,5 35,22 52,22 38,33 43,50 30,39 17,50 22,33 8,22 25,22" stroke="#C9A84C" stroke-width="1.5" fill="none"/></svg>
-              <span>Award</span>
-              <span>Winning</span>
-            </div>
-          </div>
-          <div class="about-exp-bar">
-            <div class="exp-bar-fill" style="width: 85%"></div>
-            <div class="exp-bar-label">
-              <span>Cinematic Excellence</span>
-              <span>85%</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="about-content">
-          <div class="section-eyebrow reveal-up">
-            <span class="eyebrow-dot"></span> Our Story
-          </div>
-          <h2 class="section-title reveal-up">
-            Born at the <em>Peak</em><br/>of Creative Vision
-          </h2>
-          <p class="about-lead reveal-up">
-            Horeb — the mountain of God — is where extraordinary encounters happen. That is the standard we hold every frame, every story, every project to.
-          </p>
-          <p class="about-body reveal-up">
-            Horeb Digital Network Inc. is a full-service film and production house delivering cinematic excellence across commercial advertising, feature films, documentaries, music videos, and branded content. We combine the art of storytelling with cutting-edge technology to produce work that doesn't just inform — it transforms.
-          </p>
-          <div class="about-pillars reveal-up">
-            <div class="pillar">
-              <div class="pillar-icon">
-                <svg viewBox="0 0 32 32" fill="none"><path d="M16 3L3 10v12l13 7 13-7V10z" stroke="#C9A84C" stroke-width="1.5" stroke-linejoin="round"/></svg>
-              </div>
-              <div>
-                <strong>Vision-Driven</strong>
-                <p>Every project starts with your story.</p>
-              </div>
-            </div>
-            <div class="pillar">
-              <div class="pillar-icon">
-                <svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="12" stroke="#C9A84C" stroke-width="1.5"/><path d="M12 16l3 3 5-5" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round"/></svg>
-              </div>
-              <div>
-                <strong>Quality Obsessed</strong>
-                <p>Cinematic grade in every deliverable.</p>
-              </div>
-            </div>
-            <div class="pillar">
-              <div class="pillar-icon">
-                <svg viewBox="0 0 32 32" fill="none"><path d="M4 28V16L16 4l12 12v12H20v-8h-8v8z" stroke="#C9A84C" stroke-width="1.5" stroke-linejoin="round"/></svg>
-              </div>
-              <div>
-                <strong>Built to Last</strong>
-                <p>Content that endures beyond trends.</p>
-              </div>
-            </div>
-          </div>
-          <a href="#contact" class="btn btn-primary reveal-up">Work With Us</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════════════════════ SERVICES -->
-  <section class="services" id="services">
-    <div class="services-bg-text">PRODUCTION</div>
-    <div class="container">
-      <div class="section-header">
-        <div class="section-eyebrow reveal-up"><span class="eyebrow-dot"></span> What We Do</div>
-        <h2 class="section-title reveal-up">
-          Full-Spectrum <em>Production</em><br/>Excellence
-        </h2>
-        <p class="section-sub reveal-up">From a single idea to a complete cinematic universe — we handle every frame.</p>
-      </div>
-
-      <div class="services-grid">
-
-        <div class="service-card service-card--large reveal-up">
-          <div class="service-card-icon">
-            <svg viewBox="0 0 64 64" fill="none"><rect x="4" y="14" width="56" height="36" rx="3" stroke="#C9A84C" stroke-width="2"/><circle cx="32" cy="32" r="9" stroke="#C9A84C" stroke-width="2"/><circle cx="32" cy="32" r="4" fill="#C9A84C" fill-opacity=".3" stroke="#C9A84C" stroke-width="1.5"/><path d="M54 22h4M54 32h4M54 42h4M6 22H2M6 32H2M6 42H2" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round"/></svg>
-          </div>
-          <div class="service-number">01</div>
-          <h3>Film &amp; Cinema Production</h3>
-          <p>Feature films, short films, and indie productions crafted with Hollywood-grade equipment and storytelling mastery. From pre-production to final cut — we live in every scene.</p>
-          <div class="service-tags">
-            <span>Feature Films</span><span>Short Films</span><span>Indie Projects</span>
-          </div>
-          <a href="#contact" class="service-link">
-            Explore <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
-        </div>
-
-        <div class="service-card reveal-up">
-          <div class="service-card-icon">
-            <svg viewBox="0 0 64 64" fill="none"><rect x="8" y="18" width="32" height="24" rx="2" stroke="#C9A84C" stroke-width="2"/><path d="M40 26l16-8v24l-16-8V26z" stroke="#C9A84C" stroke-width="2" stroke-linejoin="round"/></svg>
-          </div>
-          <div class="service-number">02</div>
-          <h3>Commercial &amp; Brand Films</h3>
-          <p>Advertising campaigns, corporate videos, and brand stories that command attention and drive results across every platform.</p>
-          <div class="service-tags">
-            <span>TV Commercials</span><span>Brand Stories</span>
-          </div>
-          <a href="#contact" class="service-link">Explore <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-
-        <div class="service-card reveal-up">
-          <div class="service-card-icon">
-            <svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="20" stroke="#C9A84C" stroke-width="2"/><path d="M26 22l16 10-16 10V22z" fill="#C9A84C" fill-opacity=".3" stroke="#C9A84C" stroke-width="2" stroke-linejoin="round"/></svg>
-          </div>
-          <div class="service-number">03</div>
-          <h3>Music Video Production</h3>
-          <p>Visually stunning music videos that amplify your artistry. From concept development and set design to post, we are your creative co-director.</p>
-          <div class="service-tags">
-            <span>Concept Design</span><span>Set Direction</span>
-          </div>
-          <a href="#contact" class="service-link">Explore <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-
-        <div class="service-card reveal-up">
-          <div class="service-card-icon">
-            <svg viewBox="0 0 64 64" fill="none"><path d="M12 52V24l20-12 20 12v28" stroke="#C9A84C" stroke-width="2" stroke-linejoin="round"/><rect x="24" y="36" width="16" height="16" stroke="#C9A84C" stroke-width="2"/><path d="M20 24h8M36 24h8" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round"/></svg>
-          </div>
-          <div class="service-number">04</div>
-          <h3>Documentary Filmmaking</h3>
-          <p>Compelling, truth-driven documentaries that capture real stories with cinematic depth, research integrity, and emotional resonance.</p>
-          <div class="service-tags">
-            <span>Long-Form Docs</span><span>Mini-Series</span>
-          </div>
-          <a href="#contact" class="service-link">Explore <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-
-        <div class="service-card reveal-up">
-          <div class="service-card-icon">
-            <svg viewBox="0 0 64 64" fill="none"><rect x="8" y="8" width="48" height="48" rx="4" stroke="#C9A84C" stroke-width="2"/><path d="M16 44l10-14 8 10 6-8 8 12" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22" cy="22" r="4" stroke="#C9A84C" stroke-width="1.5"/></svg>
-          </div>
-          <div class="service-number">05</div>
-          <h3>Post-Production &amp; VFX</h3>
-          <p>Professional editing, color grading, visual effects, motion graphics, and sound design that elevates raw footage into art.</p>
-          <div class="service-tags">
-            <span>Color Grading</span><span>VFX</span><span>Sound Design</span>
-          </div>
-          <a href="#contact" class="service-link">Explore <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-
-        <div class="service-card reveal-up">
-          <div class="service-card-icon">
-            <svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="14" stroke="#C9A84C" stroke-width="2"/><path d="M32 18V8M32 56v-10M18 32H8M56 32H46M22 22L15 15M49 49L42 42M22 42L15 49M49 15L42 22" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round"/></svg>
-          </div>
-          <div class="service-number">06</div>
-          <h3>Live Event &amp; Broadcast</h3>
-          <p>Multi-camera live production for concerts, church services, corporate events, and sports — broadcast ready in real-time.</p>
-          <div class="service-tags">
-            <span>Live Streaming</span><span>Multi-Cam</span>
-          </div>
-          <a href="#contact" class="service-link">Explore <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════════════════════ SHOWREEL BANNER -->
-  <section class="reel-banner">
-    <div class="reel-bg"></div>
-    <div class="reel-content">
-      <p class="reel-eyebrow">Showreel 2024</p>
-      <h2>See What We're<br/>Capable Of</h2>
-      <button class="reel-play-btn" id="reelBtn" aria-label="Play showreel">
-        <div class="play-circle">
-          <svg viewBox="0 0 24 24" fill="none"><path d="M8 5l12 7-12 7V5z" fill="#0a0a0a"/></svg>
-        </div>
-        <span>Play Showreel</span>
-      </button>
-    </div>
-    <!-- Cinematic frame overlays -->
-    <div class="reel-corner reel-corner--tl"></div>
-    <div class="reel-corner reel-corner--tr"></div>
-    <div class="reel-corner reel-corner--bl"></div>
-    <div class="reel-corner reel-corner--br"></div>
-  </section>
-
-  <!-- Video Modal -->
-  <div class="video-modal" id="videoModal">
-    <div class="video-modal-overlay" id="modalOverlay"></div>
-    <div class="video-modal-inner">
-      <button class="modal-close" id="modalClose">
-        <svg viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-      </button>
-      <div class="video-wrapper">
-        <div class="video-placeholder">
-          <svg width="80" height="80" viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="38" stroke="#C9A84C" stroke-width="2"/><path d="M32 26l24 14-24 14V26z" fill="#C9A84C"/></svg>
-          <p>Your showreel video will play here</p>
-          <span>Upload your reel video to /assets/showreel.mp4</span>
-        </div>
-      </div>
+<style>
+.message{background:var(--panel)}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:32px}
+.pillar{background:var(--bg);border-radius:18px;padding:28px;display:flex;flex-direction:column}
+.pillar svg{width:56px;height:56px;margin-bottom:16px}
+.pillar q{display:block;margin-top:auto;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-style:italic;quotes:none;font-size:15.5px}
+.pillar q b{display:block;font-style:normal;color:light-dark(var(--wine),var(--gold));font-size:14px;margin-top:4px}
+@media(max-width:900px){.pillars{grid-template-columns:1fr}}
+</style>
+<section id="message" class="band message">
+  <div class="wrap">
+    <h2>The message</h2>
+    <p>Three convictions shape every sermon, book and film in this ministry.</p>
+    <div class="pillars">
+      <article class="pillar">
+        <svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="26" fill="#4a0f1f"/><path d="M31 8 L18 31 h9 l-3 17 L38 23 h-9z" fill="#e8b23a"/></svg>
+        <h3>The manifestation of the power of God</h3>
+        <p>The gospel is not words alone. God confirms His word with signs, healing and deliverance, and believers are called to walk in that same demonstration of the Spirit.</p>
+        <q>“My speech and my preaching was not with enticing words of man’s wisdom, but in demonstration of the Spirit and of power.”<b>1 Corinthians 2:4 (KJV)</b></q>
+      </article>
+      <article class="pillar">
+        <svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="26" fill="#4a0f1f"/><path d="M17 28a11 11 0 1 1 3.2 7.8" fill="none" stroke="#e8b23a" stroke-width="4" stroke-linecap="round"/><path d="M12 32 l5-6 6 5z" fill="#e8b23a"/></svg>
+        <h3>The restoration of all things</h3>
+        <p>What was lost in the fall, God is restoring: in individuals, families, the church and the nations, as heaven’s purposes are brought to fullness on the earth.</p>
+        <q>“The times of restitution of all things, which God hath spoken by the mouth of all his holy prophets since the world began.”<b>Acts 3:21 (KJV)</b></q>
+      </article>
+      <article class="pillar">
+        <svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="26" fill="#4a0f1f"/><circle cx="28" cy="28" r="14" fill="none" stroke="#e8b23a" stroke-width="3"/><path d="M14 28h28M28 14c-6 6-6 22 0 28M28 14c6 6 6 22 0 28" fill="none" stroke="#e8b23a" stroke-width="2.4"/></svg>
+        <h3>The global sons of Yahweh</h3>
+        <p>God is raising mature sons and daughters in every nation: people who know their Father, carry His nature and stand as agents of restoration in their generation.</p>
+        <q>“For as many as are led by the Spirit of God, they are the sons of God.”<b>Romans 8:14 (KJV)</b></q>
+      </article>
     </div>
   </div>
+</section>
 
-  <!-- ═══════════════════════════════════════════ PORTFOLIO -->
-  <section class="portfolio" id="work">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-eyebrow reveal-up"><span class="eyebrow-dot"></span> Our Work</div>
-        <h2 class="section-title reveal-up">Stories We've <em>Told</em></h2>
-        <p class="section-sub reveal-up">A curated selection of productions that define our craft.</p>
-      </div>
+<style>
+.areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:24px}
+.area{padding:24px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:40px minmax(0,1fr);gap:16px}
+.area i{width:40px;height:40px;border-radius:50%;background:var(--gold);display:block;margin-top:4px}
+.area p{color:var(--mute);margin:0}
+@media(max-width:760px){.areas{grid-template-columns:1fr}}
+</style>
+<section id="ministry" class="band">
+  <div class="wrap">
+    <h2>Ministry</h2>
+    <p>Available for churches, conferences, crusades and leadership gatherings in the United States and around the world.</p>
+    <div class="areas" id="areas"></div>
+  </div>
+</section>
 
-      <div class="portfolio-filter reveal-up">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="film">Film</button>
-        <button class="filter-btn" data-filter="commercial">Commercial</button>
-        <button class="filter-btn" data-filter="music">Music Video</button>
-        <button class="filter-btn" data-filter="doc">Documentary</button>
-      </div>
-
-      <div class="portfolio-grid">
-
-        <div class="port-card reveal-up" data-category="film">
-          <div class="port-thumb">
-            <div class="port-img port-img--1"></div>
-            <div class="port-overlay">
-              <div class="port-play">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M8 5l12 7-12 7V5z" fill="white"/></svg>
-              </div>
-              <div class="port-info">
-                <span class="port-cat">Feature Film</span>
-                <h4>The Last Horizon</h4>
-                <p>Award-winning feature film — Sundance Selection 2023</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="port-card reveal-up" data-category="commercial">
-          <div class="port-thumb">
-            <div class="port-img port-img--2"></div>
-            <div class="port-overlay">
-              <div class="port-play">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M8 5l12 7-12 7V5z" fill="white"/></svg>
-              </div>
-              <div class="port-info">
-                <span class="port-cat">Brand Film</span>
-                <h4>Legacy &amp; Co. Campaign</h4>
-                <p>National TV commercial — 12M+ impressions</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="port-card port-card--tall reveal-up" data-category="music">
-          <div class="port-thumb">
-            <div class="port-img port-img--3"></div>
-            <div class="port-overlay">
-              <div class="port-play">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M8 5l12 7-12 7V5z" fill="white"/></svg>
-              </div>
-              <div class="port-info">
-                <span class="port-cat">Music Video</span>
-                <h4>Grace &amp; Fire — Arise</h4>
-                <p>Gospel music video — 5M+ views</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="port-card reveal-up" data-category="doc">
-          <div class="port-thumb">
-            <div class="port-img port-img--4"></div>
-            <div class="port-overlay">
-              <div class="port-play">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M8 5l12 7-12 7V5z" fill="white"/></svg>
-              </div>
-              <div class="port-info">
-                <span class="port-cat">Documentary</span>
-                <h4>Voices of the Forgotten</h4>
-                <p>Human rights documentary — HBO shortlisted</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="port-card reveal-up" data-category="commercial">
-          <div class="port-thumb">
-            <div class="port-img port-img--5"></div>
-            <div class="port-overlay">
-              <div class="port-play">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M8 5l12 7-12 7V5z" fill="white"/></svg>
-              </div>
-              <div class="port-info">
-                <span class="port-cat">Commercial</span>
-                <h4>Elemental Beauty — Launch</h4>
-                <p>Beauty brand campaign — 3 continent release</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="port-card port-card--wide reveal-up" data-category="film">
-          <div class="port-thumb">
-            <div class="port-img port-img--6"></div>
-            <div class="port-overlay">
-              <div class="port-play">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M8 5l12 7-12 7V5z" fill="white"/></svg>
-              </div>
-              <div class="port-info">
-                <span class="port-cat">Short Film</span>
-                <h4>Between Two Rivers</h4>
-                <p>Festival circuit winner — 7 international awards</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-      <div class="portfolio-cta reveal-up">
-        <a href="#contact" class="btn btn-outline">Request Full Portfolio</a>
-      </div>
+<style>
+.works{background:var(--wine2);color:#f5ece6}
+.works .wrap>p{color:#d8c4bc}
+.shelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:32px}
+.work svg{width:100%;height:auto;display:block;border-radius:10px}
+.bookframe{aspect-ratio:3/2;background:#4a0f1f;border-radius:10px;display:flex;align-items:center;justify-content:center;padding:12px}.bookframe img{height:100%;width:auto;max-width:100%;object-fit:contain;border-radius:4px;box-shadow:0 8px 24px #0008}
+.work h3{margin:16px 0 4px}
+.work .kind{color:var(--gold);font-weight:700;font-size:14px}
+.work p{color:#d8c4bc;font-size:16px}
+@media(max-width:860px){.shelf{grid-template-columns:1fr 1fr}}@media(max-width:520px){.shelf{grid-template-columns:1fr}}
+</style>
+<section id="books-films" class="band works">
+  <div class="wrap">
+    <h2>Books &amp; films</h2>
+    <p>The gospel told through the page and the screen.</p>
+    <div class="shelf">
+      <article class="work">
+        <div class="bookframe"><img src="images/blind-angel-cover.jpg" alt="Cover of The Blind Angel" loading="lazy"></div>
+        <div class="kind">Book</div><h3>The Blind Angel</h3>
+        <p>A novel by Olusola S. Adeaga. <a href="https://www.amazon.com/Audible-Blind-Angel/dp/B0FVZMNGZX" style="color:var(--gold)">Get it on Amazon</a></p>
+      </article>
+      <article class="work">
+        <svg viewBox="0 0 300 200" aria-hidden="true"><rect width="300" height="200" fill="#1d0409"/><rect x="0" y="18" width="300" height="164" fill="#3a0a18"/><circle cx="210" cy="78" r="30" fill="#e8b23a" opacity=".85"/><path d="M0 150 Q90 112 160 140 T300 132 V182 H0Z" fill="#2c0712"/><path d="M112 150 a10 10 0 1 1 0.1 0z" fill="#1d0409"/><path d="M104 158 h18 l8 24 h-34z" fill="#1d0409"/><g fill="#f6efe4"><rect x="10" y="6" width="10" height="7"/><rect x="40" y="6" width="10" height="7"/><rect x="70" y="6" width="10" height="7"/><rect x="250" y="6" width="10" height="7"/><rect x="280" y="6" width="10" height="7"/><rect x="10" y="187" width="10" height="7"/><rect x="40" y="187" width="10" height="7"/><rect x="250" y="187" width="10" height="7"/><rect x="280" y="187" width="10" height="7"/></g></svg>
+        <div class="kind">Gospel film</div><h3>Ela</h3>
+        <p>A gospel period film, written, directed and produced by Olusola S. Adeaga.</p>
+      </article>
+      <article class="work">
+        <svg viewBox="0 0 300 200" aria-hidden="true"><rect width="300" height="200" fill="#1d0409"/><rect x="0" y="18" width="300" height="164" fill="#5c1426"/><circle cx="150" cy="64" r="26" fill="#fff6dc" opacity=".9"/><path d="M0 182 Q150 120 300 182Z" fill="#2c0712"/><circle cx="150" cy="118" r="9" fill="#1d0409"/><path d="M140 128 h20 l10 34 h-40z" fill="#1d0409"/><g fill="#f6efe4"><rect x="10" y="6" width="10" height="7"/><rect x="40" y="6" width="10" height="7"/><rect x="70" y="6" width="10" height="7"/><rect x="250" y="6" width="10" height="7"/><rect x="280" y="6" width="10" height="7"/><rect x="10" y="187" width="10" height="7"/><rect x="40" y="187" width="10" height="7"/><rect x="250" y="187" width="10" height="7"/><rect x="280" y="187" width="10" height="7"/></g></svg>
+        <div class="kind">Gospel film</div><h3>Once Upon A Little Girl</h3>
+        <p>A gospel film by Olusola S. Adeaga.</p>
+      </article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ═══════════════════════════════════════════ PROCESS -->
-  <section class="process" id="process">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-eyebrow reveal-up"><span class="eyebrow-dot"></span> How We Work</div>
-        <h2 class="section-title reveal-up">From <em>Brief</em> to <em>Brilliance</em></h2>
-        <p class="section-sub reveal-up">Our process is built for creative freedom and professional precision.</p>
+<style>
+.forms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.formcard{background:var(--panel);border-radius:18px;padding:clamp(22px,3vw,36px)}
+.formcard>p{color:var(--mute)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:block;font-weight:600;font-size:15px;margin-bottom:14px}
+input,textarea,select{display:block;width:100%;margin-top:6px;font:16px "Source Sans 3",sans-serif;padding:12px 14px;min-height:48px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+textarea{min-height:120px;resize:vertical}
+.note{margin-top:14px;padding:12px 14px;border-radius:10px;background:light-dark(#fbf3dc,#3a2a0a);font-size:15px;display:none}
+.note.on{display:block}
+@media(max-width:900px){.forms{grid-template-columns:1fr}}@media(max-width:480px){.grid2{grid-template-columns:1fr}}
+</style>
+<section class="band" id="invite-prayer">
+  <div class="wrap forms">
+    <form class="formcard" id="invite">
+      <h2>Invite to minister</h2>
+      <p>Churches, conferences and ministries anywhere in the world are welcome to request a visit.</p>
+      <div class="grid2">
+        <label>Your name<input id="inv-name" name="name" required autocomplete="name"></label>
+        <label>Email<input id="inv-email" name="email" type="email" required autocomplete="email"></label>
+        <label>Church or organization<input id="inv-org" name="org"></label>
+        <label>City and country<input id="inv-place" name="place"></label>
+        <label>Type of event<select id="inv-type" name="type"><option>Church service</option><option>Conference</option><option>Crusade or outreach</option><option>Leadership training</option><option>Retreat</option><option>Film screening</option><option>Other</option></select></label>
+        <label>Proposed dates<input id="inv-dates" name="dates" placeholder="e.g. March 2027"></label>
       </div>
+      <label>Tell us about the gathering<textarea id="inv-msg" name="message"></textarea></label>
+      <button class="btn" type="submit">Send invitation</button>
+      <div class="note" id="inv-note" role="status"></div>
+    </form>
+    <form class="formcard" id="prayer">
+      <h2>Prayer request</h2>
+      <p>Share what you need prayer for. Every request is received with care and kept in confidence.</p>
+      <label>Your name (optional)<input id="pr-name" name="name" autocomplete="name"></label>
+      <label>Email (optional, for a reply)<input id="pr-email" name="email" type="email" autocomplete="email"></label>
+      <label>Your request<textarea id="pr-msg" name="request" required style="min-height:200px"></textarea></label>
+      <button class="btn" type="submit">Send prayer request</button>
+      <div class="note" id="pr-note" role="status"></div>
+    </form>
+  </div>
+</section>
 
-      <div class="process-steps">
-        <div class="process-line"></div>
-
-        <div class="process-step reveal-up">
-          <div class="step-number">01</div>
-          <div class="step-icon">
-            <svg viewBox="0 0 48 48" fill="none"><path d="M24 6c9.94 0 18 8.06 18 18S33.94 42 24 42 6 33.94 6 24 14.06 6 24 6z" stroke="#C9A84C" stroke-width="1.5"/><path d="M16 24l6 6 10-12" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </div>
-          <div class="step-content">
-            <h3>Discovery &amp; Brief</h3>
-            <p>We listen before we create. Deep-dive consultations uncover your vision, audience, and goals so every creative decision is intentional.</p>
-          </div>
-        </div>
-
-        <div class="process-step reveal-up">
-          <div class="step-number">02</div>
-          <div class="step-icon">
-            <svg viewBox="0 0 48 48" fill="none"><rect x="8" y="8" width="32" height="32" rx="2" stroke="#C9A84C" stroke-width="1.5"/><path d="M16 20h16M16 28h10" stroke="#C9A84C" stroke-width="2" stroke-linecap="round"/></svg>
-          </div>
-          <div class="step-content">
-            <h3>Creative Development</h3>
-            <p>Scripts, storyboards, mood boards, and shot lists — we craft a full creative blueprint before a single camera rolls.</p>
-          </div>
-        </div>
-
-        <div class="process-step reveal-up">
-          <div class="step-number">03</div>
-          <div class="step-icon">
-            <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="14" width="36" height="24" rx="2" stroke="#C9A84C" stroke-width="1.5"/><circle cx="24" cy="26" r="6" stroke="#C9A84C" stroke-width="1.5"/><path d="M18 14v-4M30 14v-4" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round"/></svg>
-          </div>
-          <div class="step-content">
-            <h3>Production</h3>
-            <p>Lights, camera, action. Our crew brings your vision to life with precision logistics, professional talent, and cinematic-grade equipment.</p>
-          </div>
-        </div>
-
-        <div class="process-step reveal-up">
-          <div class="step-number">04</div>
-          <div class="step-icon">
-            <svg viewBox="0 0 48 48" fill="none"><path d="M8 16h32M8 24h24M8 32h16" stroke="#C9A84C" stroke-width="2" stroke-linecap="round"/><circle cx="38" cy="32" r="6" stroke="#C9A84C" stroke-width="1.5"/><path d="M35 32l2 2 3-3" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round"/></svg>
-          </div>
-          <div class="step-content">
-            <h3>Post-Production</h3>
-            <p>Where good becomes legendary. Editing, color, sound, VFX, and motion graphics — every detail refined until it's perfect.</p>
-          </div>
-        </div>
-
-        <div class="process-step reveal-up">
-          <div class="step-number">05</div>
-          <div class="step-icon">
-            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="16" stroke="#C9A84C" stroke-width="1.5"/><path d="M16 24l8 8 8-8M24 16v16" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </div>
-          <div class="step-content">
-            <h3>Delivery &amp; Launch</h3>
-            <p>Platform-optimized exports, delivery to broadcast specs, and distribution strategy support — your content, everywhere it needs to be.</p>
-          </div>
-        </div>
-
-      </div>
+<style>
+.give{background:var(--wine);color:#f5ece6}
+.give .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+.give p{color:#e3d0c8}
+@media(max-width:820px){.give .wrap{grid-template-columns:1fr}}
+</style>
+<section id="give" class="band give">
+  <div class="wrap">
+    <div>
+      <h2>Partner with the ministry</h2>
+      <p>Your giving helps carry the gospel to the nations through preaching, teaching, books and gospel films.</p>
     </div>
-  </section>
-
-  <!-- ═══════════════════════════════════════════ TESTIMONIALS -->
-  <section class="testimonials">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-eyebrow reveal-up"><span class="eyebrow-dot"></span> Client Stories</div>
-        <h2 class="section-title reveal-up">Voices That <em>Matter</em></h2>
-      </div>
-
-      <div class="testimonials-slider" id="testimonialSlider">
-        <div class="testimonials-track" id="testimonialTrack">
-
-          <div class="testimonial-card">
-            <div class="testimonial-quote">&#8220;</div>
-            <p>Horeb Digital didn't just produce our commercial — they created a piece of art that became the face of our brand. The level of detail, professionalism, and creative genius is unmatched.</p>
-            <div class="testimonial-author">
-              <div class="author-avatar"></div>
-              <div>
-                <strong>Amara Osei</strong>
-                <span>CEO, Luminary Brands</span>
-              </div>
-              <div class="testimonial-stars">★★★★★</div>
-            </div>
-          </div>
-
-          <div class="testimonial-card">
-            <div class="testimonial-quote">&#8220;</div>
-            <p>From concept to delivery, the team was exceptional. Our documentary screened at three international film festivals. We couldn't have done this without Horeb Digital Network.</p>
-            <div class="testimonial-author">
-              <div class="author-avatar"></div>
-              <div>
-                <strong>Dr. James Folarin</strong>
-                <span>Director, Heritage Foundation</span>
-              </div>
-              <div class="testimonial-stars">★★★★★</div>
-            </div>
-          </div>
-
-          <div class="testimonial-card">
-            <div class="testimonial-quote">&#8220;</div>
-            <p>The music video they produced for my single crossed 5 million views in two weeks. Horeb Digital elevated my entire brand identity. These people see what others can't.</p>
-            <div class="testimonial-author">
-              <div class="author-avatar"></div>
-              <div>
-                <strong>Sola Akinwande</strong>
-                <span>Recording Artist</span>
-              </div>
-              <div class="testimonial-stars">★★★★★</div>
-            </div>
-          </div>
-
-          <div class="testimonial-card">
-            <div class="testimonial-quote">&#8220;</div>
-            <p>Working with Horeb Digital was the best investment we made for our product launch. The cinematic quality, the story arc, the emotional pull — it outperformed every metric we set.</p>
-            <div class="testimonial-author">
-              <div class="author-avatar"></div>
-              <div>
-                <strong>Rachel Chen</strong>
-                <span>VP Marketing, NovaTech</span>
-              </div>
-              <div class="testimonial-stars">★★★★★</div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-      <div class="testimonial-controls">
-        <button class="testimonial-btn" id="prevBtn" aria-label="Previous">
-          <svg viewBox="0 0 24 24" fill="none"><path d="M19 12H5M12 19l-7-7 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
-        <div class="testimonial-dots" id="testimonialDots"></div>
-        <button class="testimonial-btn" id="nextBtn" aria-label="Next">
-          <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
-      </div>
+    <div>
+      <p><b style="color:var(--gold)">Online giving is coming soon.</b> To give or partner in the meantime, please reach out through the contact details below.</p>
+      <a class="btn" href="#contact">Contact the ministry</a>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ═══════════════════════════════════════════ CLIENTS -->
-  <section class="clients">
-    <div class="container">
-      <div class="section-eyebrow reveal-up" style="justify-content:center"><span class="eyebrow-dot"></span> Trusted By</div>
-      <div class="clients-grid reveal-up">
-        <div class="client-logo">MediaPrime</div>
-        <div class="client-logo">LuminaTV</div>
-        <div class="client-logo">GospelNet</div>
-        <div class="client-logo">NovaRecords</div>
-        <div class="client-logo">HeritageFDN</div>
-        <div class="client-logo">BrightPath</div>
-        <div class="client-logo">UrbanPulse</div>
-        <div class="client-logo">EliteStudio</div>
-      </div>
-    </div>
-  </section>
+<style>
+.contact .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.contact h3{font-size:20px;margin-bottom:6px;color:light-dark(var(--wine),var(--gold))}
+.contact p{color:var(--mute)}
+.contact ul{list-style:none;padding:0;margin:0}
+.contact li{margin-bottom:6px}
+@media(max-width:760px){.contact .wrap{grid-template-columns:1fr}}
+</style>
+<section id="contact" class="band contact">
+  <div class="wrap">
+    <div><h2>Contact</h2><p>For invitations, partnership and prayer.</p></div>
+    <div><h3>Location</h3><p>Texas, United States<br>Available to travel worldwide</p></div>
+    <div><h3>Follow</h3><ul>
+      <li><a href="https://www.facebook.com/olusolaadeaga/">Facebook</a></li>
+      <li><a href="https://www.instagram.com/olusolaadeaga/">Instagram</a></li>
+      <li><a href="https://x.com/Solaadeaga">X (Twitter)</a></li>
+    </ul></div>
+  </div>
+</section>
 
-  <!-- ═══════════════════════════════════════════ CONTACT -->
-  <section class="contact" id="contact">
-    <div class="container">
-      <div class="contact-grid">
+<style>
+footer{background:var(--wine2);color:#cdb8b0;padding:28px max(5vw,16px);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> Olusola S. Adeaga Ministries</span>
+    <span>For the business side of the work, visit <a href="https://www.horebdigitalnetwork.com">Horeb Digital Network</a></span>
+  </div>
+</footer>
 
-        <div class="contact-info">
-          <div class="section-eyebrow reveal-up"><span class="eyebrow-dot"></span> Get In Touch</div>
-          <h2 class="section-title reveal-up">Let's Create<br/><em>Something</em><br/>Extraordinary</h2>
-          <p class="reveal-up">Have a project in mind? Tell us your vision and let's build something the world won't forget.</p>
+<script>
+{
+  const areas=[
+    ["Preaching","The word of God preached with conviction and power, for Sunday services, revivals and crusades."],
+    ["Apostolic & prophetic teaching","Deep teaching that builds churches and believers, equipping sons to understand their identity, authority and purpose."],
+    ["Conferences & leadership","Sessions for pastors, ministers and leaders on the restoration of all things and the move of God in this generation."],
+    ["Gospel media","Gospel films and written works that carry the message beyond the pulpit to homes and screens around the world."]
+  ];
+  document.getElementById('areas').innerHTML=areas.map(([t,d])=>`<div class="area"><i></i><div><h3>${t.replace('&','&amp;')}</h3><p>${d}</p></div></div>`).join('');
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  const hook=(id,note,msg)=>document.getElementById(id).addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById(note);n.textContent=msg;n.classList.add('on');});
+  hook('invite','inv-note','Thank you. This form will be connected to the ministry inbox when the site goes live; nothing has been sent yet.');
+  hook('prayer','pr-note','Thank you. This form will be connected to the ministry inbox when the site goes live; nothing has been sent yet.');
+}
+</script>
 
-          <div class="contact-details reveal-up">
-            <div class="contact-item">
-              <div class="contact-item-icon">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 015.1 12.82a19.79 19.79 0 01-3.07-8.67A2 2 0 014.01 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </div>
-              <div>
-                <strong>Phone</strong>
-                <span>+1 (800) HOREB-01</span>
-              </div>
-            </div>
-            <div class="contact-item">
-              <div class="contact-item-icon">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 6l-10 7L2 6" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </div>
-              <div>
-                <strong>Email</strong>
-                <span>hello@horebdigitalnetwork.com</span>
-              </div>
-            </div>
-            <div class="contact-item">
-              <div class="contact-item-icon">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="10" r="3" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </div>
-              <div>
-                <strong>Studio</strong>
-                <span>www.horebdigitalnetwork.com</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="social-links reveal-up">
-            <a href="#" class="social-link" aria-label="Instagram">
-              <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
-            </a>
-            <a href="#" class="social-link" aria-label="YouTube">
-              <svg viewBox="0 0 24 24" fill="none"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.95 1.95C5.12 20 12 20 12 20s6.88 0 8.59-.47a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z" stroke="currentColor" stroke-width="1.5"/><path d="M9.75 15.02l5.75-3.02-5.75-3.02v6.04z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
-            </a>
-            <a href="#" class="social-link" aria-label="LinkedIn">
-              <svg viewBox="0 0 24 24" fill="none"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="1.5"/></svg>
-            </a>
-            <a href="#" class="social-link" aria-label="Vimeo">
-              <svg viewBox="0 0 24 24" fill="none"><path d="M22 7.42c-.09 2.01-1.5 4.77-4.22 8.26C14.98 19.3 12.6 21 10.57 21c-1.2 0-2.22-1.11-3.06-3.33L6.1 13.5C5.5 11.28 4.83 10.17 4.1 10.17c-.16 0-.72.34-1.68 1.01L1 9.75c1.07-.94 2.12-1.88 3.14-2.83C5.6 5.65 6.7 4.9 7.47 4.83c1.92-.18 3.1 1.13 3.55 3.93.48 3 .81 4.87 1 5.6.55 2.5 1.16 3.74 1.83 3.74.52 0 1.3-.82 2.34-2.46 1.04-1.64 1.6-2.9 1.67-3.77.15-1.43-.41-2.15-1.67-2.15-.6 0-1.21.14-1.84.41 1.22-4 3.56-5.95 7.02-5.82.26.01.52.05.77.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-            </a>
-          </div>
-        </div>
-
-        <div class="contact-form-wrap reveal-up">
-          <form class="contact-form" id="contactForm" action="https://formspree.io/f/xlganbge" method="POST" novalidate>
-            <div class="form-row">
-              <div class="form-group">
-                <label for="firstName">First Name</label>
-                <input type="text" id="firstName" name="firstName" placeholder="John" required />
-              </div>
-              <div class="form-group">
-                <label for="lastName">Last Name</label>
-                <input type="text" id="lastName" name="lastName" placeholder="Doe" required />
-              </div>
-            </div>
-            <div class="form-group">
-              <label for="email">Email Address</label>
-              <input type="email" id="email" name="email" placeholder="john@company.com" required />
-            </div>
-            <div class="form-group">
-              <label for="projectType">Project Type</label>
-              <select id="projectType" name="projectType" required>
-                <option value="" disabled selected>Select a service</option>
-                <option>Feature Film</option>
-                <option>Commercial / Brand Film</option>
-                <option>Music Video</option>
-                <option>Documentary</option>
-                <option>Post-Production / VFX</option>
-                <option>Live Event Coverage</option>
-                <option>Other</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="budget">Estimated Budget</label>
-              <select id="budget" name="budget">
-                <option value="" disabled selected>Select budget range</option>
-                <option>$5,000 – $15,000</option>
-                <option>$15,000 – $50,000</option>
-                <option>$50,000 – $100,000</option>
-                <option>$100,000+</option>
-                <option>Let's discuss</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="message">Tell Us About Your Project</label>
-              <textarea id="message" name="message" rows="5" placeholder="Share your vision, timeline, and any details that will help us understand your project..." required></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary btn-full">
-              <span>Send Your Brief</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </button>
-            <div class="form-success" id="formSuccess">
-              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#C9A84C" stroke-width="1.5"/><path d="M8 12l3 3 5-5" stroke="#C9A84C" stroke-width="2" stroke-linecap="round"/></svg>
-              <p>Your brief has been sent. We'll be in touch within 24 hours.</p>
-            </div>
-          </form>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════════════════════ FOOTER -->
-  <footer class="footer">
-    <div class="footer-top">
-      <div class="container">
-        <div class="footer-grid">
-          <div class="footer-brand">
-            <a href="#home" class="nav-logo">
-              <div class="logo-mark">
-                <svg viewBox="0 0 60 60" fill="none"><polygon points="30,4 56,18 56,42 30,56 4,42 4,18" stroke="#C9A84C" stroke-width="2" fill="none"/><text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#C9A84C" font-size="18" font-family="Bebas Neue" letter-spacing="1">H</text></svg>
-              </div>
-              <div class="logo-text">
-                <span class="logo-name">Horeb Digital</span>
-                <span class="logo-sub">Network Inc.</span>
-              </div>
-            </a>
-            <p class="footer-tagline">Where Vision Meets the Divine Frame.</p>
-            <p class="footer-desc">Full-service film and production house delivering cinematic excellence across commercial, narrative, and digital media.</p>
-          </div>
-
-          <div class="footer-col">
-            <h4>Services</h4>
-            <ul>
-              <li><a href="#services">Film &amp; Cinema Production</a></li>
-              <li><a href="#services">Commercial &amp; Brand Films</a></li>
-              <li><a href="#services">Music Video Production</a></li>
-              <li><a href="#services">Documentary Filmmaking</a></li>
-              <li><a href="#services">Post-Production &amp; VFX</a></li>
-              <li><a href="#services">Live Event &amp; Broadcast</a></li>
-            </ul>
-          </div>
-
-          <div class="footer-col">
-            <h4>Company</h4>
-            <ul>
-              <li><a href="#about">About Us</a></li>
-              <li><a href="#work">Our Work</a></li>
-              <li><a href="#process">Our Process</a></li>
-              <li><a href="#contact">Contact</a></li>
-              <li><a href="#">Careers</a></li>
-              <li><a href="#">Press &amp; Media</a></li>
-            </ul>
-          </div>
-
-          <div class="footer-col">
-            <h4>Connect</h4>
-            <ul>
-              <li><a href="#">Instagram</a></li>
-              <li><a href="#">YouTube</a></li>
-              <li><a href="#">Vimeo</a></li>
-              <li><a href="#">LinkedIn</a></li>
-              <li><a href="#">Facebook</a></li>
-            </ul>
-            <div class="footer-newsletter">
-              <p>Get production insights:</p>
-              <div class="newsletter-row">
-                <input type="email" placeholder="your@email.com" aria-label="Subscribe to newsletter"/>
-                <button type="button">Go</button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="footer-bottom">
-      <div class="container">
-        <p>&copy; 2024 Horeb Digital Network Inc. All rights reserved.</p>
-        <div class="footer-legal">
-          <a href="#">Privacy Policy</a>
-          <a href="#">Terms of Service</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- Big background logo text -->
-    <div class="footer-watermark">HOREB</div>
-  </footer>
-
-  <!-- Back to top -->
-  <button class="back-top" id="backTop" aria-label="Back to top">
-    <svg viewBox="0 0 24 24" fill="none"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  </button>
-
-  <script src="main.js"></script>
 </body>
 </html>
