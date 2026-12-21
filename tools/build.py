@@ -1,7 +1,7 @@
 """Builds the pages of solaadeaga.com. Run from the repo root: python3 tools/build.py
 The header, menu and footer live here once; each page has its own body, css/<page>.css and js/<page>.js."""
 import os
-NAV=[('book','Book'),('films','Films'),('about','About'),('invite','Invite'),('prayer','Prayer'),('give','Give')]
+NAV=[('about','About'),('book','Book'),('films','Films'),('invite','Invite'),('prayer','Prayer'),('give','Give')]
 F='https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Instrument+Sans:wght@400..700'
 DOOR='https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@900&family=Gloock&family=Young+Serif&family=Bricolage+Grotesque:wght@800&family=Newsreader:wght@500&family=Alfa+Slab+One&text=BokFilmsAbutInvePryG&display=swap'
 def page(slug,title,desc,font,body,js,extra='',head=''):
@@ -38,7 +38,7 @@ def page(slug,title,desc,font,body,js,extra='',head=''):
     open(p,'w').write(h)
 
 L=''.join(f'<span class="l" aria-hidden="true">{x}</span>' for x in ['Creation is','waiting for','the sons','of God.'])
-DOORS=[('book','Book','Blind Angel, a novel to read or hear'),('films','Films','Gospel films, on screen now'),('about','About','Who he is and what he does'),('invite','Invite','Ask him to come and minister'),('prayer','Prayer','Send a request in confidence'),('give','Give','Partner with the ministry')]
+DOORS=[('about','About','Who he is and what he does'),('book','Book','Blind Angel, a novel to read or hear'),('films','Films','Gospel films, on screen now'),('invite','Invite','Ask him to come and minister'),('prayer','Prayer','Send a request in confidence'),('give','Give','Partner with the ministry')]
 # links shared before the site had separate pages still land in the right place
 OLD="const o={'#give':'/give','#contact':'/invite','#preach':'/about','#write':'/book','#film':'/films','#build':'/games','#about':'/about','#invite':'/invite','#invite-prayer':'/invite','#prayer':'/prayer'}[location.hash];if(o)location.replace(o);"
 page('','Olusola S. Adeaga','The ministry of Olusola S. Adeaga: preaching, books and gospel films on the power of God, the restoration of all things and the sons of God.','',f'''
