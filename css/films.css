@@ -21,3 +21,4 @@ h1,h2{font-family:Gloock,serif;font-weight:400;letter-spacing:-.01em}
 .ticket[aria-pressed=true]{background:#f3b64b}.ticket:focus-visible{outline-offset:-8px;outline-color:#8e0d1b}
 .deal{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:center;margin-top:64px}.deal p{margin:0;font-size:19px}
 @media(max-width:860px){.bill,.deal,.tickets{grid-template-columns:minmax(0,1fr)}.bill .row{justify-self:start}.screen{width:92vw;min-width:0}.curtain{background-size:auto}}
+.playing{--c:0}.shut{--c:1.02}
