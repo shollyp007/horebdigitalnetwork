@@ -72,11 +72,23 @@ page('films','Films by Olusola S. Adeaga','Watch Ela, The Prime Suspect, Digital
 <button class="ticket" type="button" data-f="wool" aria-pressed="false"><img src="/images/film-dirty-wool.jpg" alt=""><span><b>Dirty Wool</b><small>Short film, 28 minutes</small></span></button></div>
 <div class="deal"><p>For screenings, licensing and broadcast, write to film@solaadeaga.com.</p><div class="row"><a class="b" href="https://www.youtube.com/@Solaadeaga">See the film channel</a><a class="b line" href="mailto:film@solaadeaga.com">Email about a film</a></div></div></div></section>''',['films'])
 
-page('about','About Olusola S. Adeaga','Olusola S. Adeaga is a preacher and an apostolic and prophetic teacher in Texas, in ministry for more than thirty years.','&family=Young+Serif','''
+page('about','About Olusola S. Adeaga','Olusola S. Adeaga was born in Ibadan, trained for missions in Ghana and for film in Jos, and has preached for more than thirty years. He lives in Texas.','&family=Young+Serif','''
 <section class="morning"><div class="sun"></div><div class="w me"><h1>Olusola S. Adeaga</h1>
-<div><p>Olusola S. Adeaga is a preacher and an apostolic and prophetic teacher. He lives in Texas and has been in ministry for more than thirty years.</p><p>He also writes and makes gospel films, so that the message can reach people who may never hear a sermon.</p></div>
+<div><p class="first">I am a child of God first. Everything else on this page came after that.</p><p>I am also a husband, a father of three, a preacher, a writer and a filmmaker. I have been in ministry for more than thirty years, and I am still learning what it means to be a son.</p></div>
 <img src="/images/olusola-portrait.jpg" alt="Olusola S. Adeaga smiling, seated in a carved gold armchair"></div></section>
-<section class="more"><div class="w"><p>His company, <a href="https://www.horebdigitalnetwork.com">Horeb Digital Network</a>, handles film, media, live production, games and software.</p><a class="b" href="/invite">Invite to minister</a></div></section>''',['about'])
+<section class="road"><div class="w"><h2>The road here</h2><ol>
+<li><b>Ibadan</b><span>Where I was born, in Nigeria</span></li>
+<li><b>Nsukka</b><span>Economics at the University of Nigeria</span></li>
+<li><b>Ghana</b><span>Missions and discipleship with Youth With A Mission</span></li>
+<li><b>Jos</b><span>Communication and digital video at Media Village</span></li>
+<li><b>Texas</b><span>Home, and the place I am sent from</span></li></ol>
+<p>I studied Economics, but my life did not go that way. I went to Ghana to train for missions, and from there to Jos to learn how to make films. The gospel and the camera have stayed together in my life ever since.</p></div></section>
+<section class="story"><div class="w">
+<article><h2>What I preach</h2><div><p>God still shows His power. He is restoring all things. And He is raising sons and daughters in every nation who know Him as Father and carry His nature.</p><p>I serve as an apostolic and prophetic teacher, and that is the message I keep returning to. Romans 8:19 says creation itself is waiting for the sons of God to be revealed. I want to help people stop waiting and grow up into who they are in Him.</p></div></article>
+<article><h2>Why I tell stories</h2><div><p>Some people will never walk into a church, but they will watch a film or open a novel. I make my work for them too.</p><p>I have written and directed gospel films, including <a href="/films">Ela, The Prime Suspect and Digital Blades</a>, and I wrote the novel <a href="/book">Blind Angel</a>. I want these stories to do more than entertain. I want them to set people free.</p></div></article>
+<article><h2>Life today</h2><div><p>I live in Texas with my family, and I travel wherever I am invited to minister. I also lead <a href="https://www.horebdigitalnetwork.com">Horeb Digital Network</a>, a film, media and live production company named after the mountain of God.</p><p>After all these years I am a student again, working on a master’s degree in Creative Technology at Southern Methodist University. There is always more to learn, and new ways to carry an old message.</p></div></article>
+</div></section>
+<section class="more"><div class="w"><p>If I can serve your church or gathering, or pray with you, please write to me.</p><div class="row"><a class="b" href="/invite">Invite to minister</a><a class="b line" href="/prayer">Send a prayer request</a></div></div></section>''',['about'])
 
 page('invite','Invite Olusola S. Adeaga to minister','Invite Olusola S. Adeaga to minister at your church, conference or gathering, in any nation.','&family=Bricolage+Grotesque:wght@800&family=Gelasio:wght@400','''
 <div class="w desk"><form id="invite"><h1>Invite to minister</h1><p>If this message would serve your church or gathering, in any nation, you are welcome to write. Your letter takes shape as you fill this in.</p>
