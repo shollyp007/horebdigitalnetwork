@@ -254,7 +254,7 @@ textarea{min-height:120px;resize:vertical}
         <label>Proposed dates<input id="inv-dates" name="dates" placeholder="e.g. March 2027"></label>
       </div>
       <label>Tell us about the gathering<textarea id="inv-msg" name="message"></textarea></label>
-      <button class="btn" type="submit">Send invitation</button>
+      <button class="btn" type="submit">Continue in email</button>
       <div class="note" id="inv-note" role="status"></div>
     </form>
     <form class="formcard" id="prayer">
@@ -263,7 +263,7 @@ textarea{min-height:120px;resize:vertical}
       <label>Your name (optional)<input id="pr-name" name="name" autocomplete="name"></label>
       <label>Email (optional, for a reply)<input id="pr-email" name="email" type="email" autocomplete="email"></label>
       <label>Your request<textarea id="pr-msg" name="request" required style="min-height:200px"></textarea></label>
-      <button class="btn" type="submit">Send prayer request</button>
+      <button class="btn" type="submit">Continue in email</button>
       <div class="note" id="pr-note" role="status"></div>
     </form>
   </div>
@@ -298,7 +298,7 @@ textarea{min-height:120px;resize:vertical}
 </style>
 <section id="contact" class="band contact">
   <div class="wrap">
-    <div><h2>Contact</h2><p>For invitations, partnership and prayer.</p></div>
+    <div><h2>Contact</h2><p>For invitations, partnership and prayer:<br><a href="mailto:pastor@solaadeaga.com">pastor@solaadeaga.com</a></p><p>For film enquiries:<br><a href="mailto:film@solaadeaga.com">film@solaadeaga.com</a></p></div>
     <div><h3>Location</h3><p>Texas, United States<br>Available to travel worldwide</p></div>
     <div><h3>Follow</h3><ul>
       <li><a href="https://www.facebook.com/olusolaadeaga/">Facebook</a></li>
@@ -329,9 +329,21 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
   ];
   document.getElementById('areas').innerHTML=areas.map(([t,d])=>`<div class="area"><i></i><div><h3>${t.replace('&','&amp;')}</h3><p>${d}</p></div></div>`).join('');
   document.getElementById('yr').textContent=new Date().getFullYear();
-  const hook=(id,note,msg)=>document.getElementById(id).addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById(note);n.textContent=msg;n.classList.add('on');});
-  hook('invite','inv-note','Thank you. This form will be connected to the ministry inbox when the site goes live; nothing has been sent yet.');
-  hook('prayer','pr-note','Thank you. This form will be connected to the ministry inbox when the site goes live; nothing has been sent yet.');
+  const TO='pastor@solaadeaga.com';
+  const val=id=>document.getElementById(id).value.trim();
+  const line=(label,v)=>v?label+': '+v:null;
+  const hook=(form,note,build)=>document.getElementById(form).addEventListener('submit',e=>{
+    e.preventDefault();
+    const {subject,lines}=build();
+    const body=lines.filter(x=>x!==null).join('\r\n');
+    const n=document.getElementById(note);
+    n.replaceChildren('Your email app should open with your message ready. Press send there to finish. If nothing opens, copy your message and email it to ');
+    const a=document.createElement('a');a.href='mailto:'+TO;a.textContent=TO;n.append(a,'.');
+    n.classList.add('on');
+    location.href='mailto:'+TO+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  });
+  hook('invite','inv-note',()=>({subject:'Invitation to minister: '+(val('inv-org')||val('inv-name')),lines:[line('Name',val('inv-name')),line('Email',val('inv-email')),line('Church or organization',val('inv-org')),line('City and country',val('inv-place')),line('Type of event',val('inv-type')),line('Proposed dates',val('inv-dates')),'',val('inv-msg')]}));
+  hook('prayer','pr-note',()=>({subject:'Prayer request',lines:[line('Name',val('pr-name')),line('Email',val('pr-email')),'',val('pr-msg')]}));
 }
 </script>
 
