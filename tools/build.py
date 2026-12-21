@@ -59,7 +59,7 @@ page('book','Blind Angel, a novel by Olusola Adeaga','Lara is blind, pregnant an
 <div class="row"><a class="b" href="https://www.amazon.com/dp/B0DJF4QM7Y">Read it on Amazon</a><a class="b line" href="https://www.audible.com/pd/Blind-Angel-Audiobook/B0FVZTZLCY">Listen on Audible</a></div></div>
 </div></section>''',['book'])
 
-page('films','Films by Olusola S. Adeaga','Watch Ela, The Prime Suspect and Digital Blades, and the trailer for Once Upon A Little Girl, gospel films by Olusola S. Adeaga. Screenings, licensing and broadcast enquiries welcome.','&family=Gloock','''
+page('films','Films by Olusola S. Adeaga','Watch Ela, The Prime Suspect, Digital Blades and Dirty Wool, and the trailer for Once Upon A Little Girl, gospel films by Olusola S. Adeaga. Screenings, licensing and broadcast enquiries welcome.','&family=Gloock','''
 <section class="house"><div class="glow" style="background-image:url(/images/film-ela.jpg)"></div>
 <div class="screen shut" id="screen"><div id="pic"><img src="/images/film-ela.jpg" alt="Poster for Ela"></div><div class="curtain"></div><div class="curtain r"></div></div>
 <div class="w bill" aria-live="polite"><div><h1 id="title">Ela</h1><p id="desc">A gospel period film, written and directed by Olusola S. Adeaga.</p></div><div class="row"><button class="b" id="playf" type="button">Play the film</button><a class="b line" id="yt" href="https://youtu.be/z5b8JrcUbAw">Open on YouTube</a></div></div>
@@ -68,7 +68,8 @@ page('films','Films by Olusola S. Adeaga','Watch Ela, The Prime Suspect and Digi
 <button class="ticket" type="button" data-f="ela" aria-pressed="true"><img src="/images/film-ela.jpg" alt=""><span><b>Ela</b><small>Full film</small></span></button>
 <button class="ticket" type="button" data-f="girl" aria-pressed="false"><img src="/images/film-once-upon-a-little-girl.jpg" alt=""><span><b>Once Upon A Little Girl</b><small>Trailer</small></span></button>
 <button class="ticket" type="button" data-f="suspect" aria-pressed="false"><img src="/images/film-the-prime-suspect.jpg" alt=""><span><b>The Prime Suspect</b><small>Full film</small></span></button>
-<button class="ticket" type="button" data-f="blades" aria-pressed="false"><img src="/images/film-digital-blades.jpg" alt=""><span><b>Digital Blades</b><small>Short film, 23 minutes</small></span></button></div>
+<button class="ticket" type="button" data-f="blades" aria-pressed="false"><img src="/images/film-digital-blades.jpg" alt=""><span><b>Digital Blades</b><small>Short film, 23 minutes</small></span></button>
+<button class="ticket" type="button" data-f="wool" aria-pressed="false"><img src="/images/film-dirty-wool.jpg" alt=""><span><b>Dirty Wool</b><small>Short film, 28 minutes</small></span></button></div>
 <div class="deal"><p>For screenings, licensing and broadcast, write to film@solaadeaga.com.</p><a class="b line" href="mailto:film@solaadeaga.com">Email about a film</a></div></div></section>''',['films'])
 
 page('about','About Olusola S. Adeaga','Olusola S. Adeaga is a preacher and an apostolic and prophetic teacher in Texas, in ministry for more than thirty years.','&family=Young+Serif','''

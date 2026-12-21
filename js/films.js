@@ -2,7 +2,8 @@
 const F={ela:{t:'Ela',d:'A gospel period film, written and directed by Olusola S. Adeaga.',i:'/images/film-ela.jpg',y:'z5b8JrcUbAw',p:'Play the film'},
  girl:{t:'Once Upon A Little Girl',d:'A gospel film by Olusola S. Adeaga.',i:'/images/film-once-upon-a-little-girl.jpg',y:'U4zSuq6bp0k',p:'Play the trailer'},
  suspect:{t:'The Prime Suspect',d:'A president disappears, his country burns, and two strangers fall in love in the middle of it. Written and directed by Olusola S. Adeaga.',i:'/images/film-the-prime-suspect.jpg',y:'jjeCZDXCqeg',p:'Play the film'},
- blades:{t:'Digital Blades',d:'A busy mother leaves the internet to raise her child. A Christian short film by Olusola S. Adeaga.',i:'/images/film-digital-blades.jpg',y:'Aku8IEykFnI',p:'Play the film'}};
+ blades:{t:'Digital Blades',d:'A busy mother leaves the internet to raise her child. A Christian short film by Olusola S. Adeaga.',i:'/images/film-digital-blades.jpg',y:'Aku8IEykFnI',p:'Play the film'},
+ wool:{t:'Dirty Wool',d:'Love in action: a short film for the body of Christ by Olusola S. Adeaga.',i:'/images/film-dirty-wool.jpg',y:'iOOCogI_H3c',p:'Play the film'}};
 const $=i=>document.getElementById(i),scr=$('screen'),T=[...document.querySelectorAll('.ticket')],still=matchMedia('(prefers-reduced-motion: reduce)').matches;let cur='ela',busy=0;
 const img=()=>{scr.classList.remove('playing');const m=new Image;m.src=F[cur].i;m.alt='Poster for '+F[cur].t;$('pic').replaceChildren(m);};
 const fill=()=>{const f=F[cur];img();$('title').textContent=f.t;$('desc').textContent=f.d;$('playf').textContent=f.p;$('yt').href='https://youtu.be/'+f.y;document.querySelector('.glow').style.backgroundImage=`url(${f.i})`;};
