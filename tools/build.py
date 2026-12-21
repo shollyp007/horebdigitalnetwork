@@ -38,7 +38,7 @@ def page(slug,title,desc,font,body,js,extra='',head=''):
     open(p,'w').write(h)
 
 L=''.join(f'<span class="l" aria-hidden="true">{x}</span>' for x in ['Creation is','waiting for','the sons','of God.'])
-DOORS=[('book','Book','Blind Angel, a novel to read or hear'),('films','Films','Two gospel films, on screen now'),('games','Games','Play one here, on the table'),('about','About','Who he is and what he teaches'),('invite','Invite','Ask him to come and minister'),('prayer','Prayer','Send a request in confidence'),('give','Give','Partner with the ministry')]
+DOORS=[('book','Book','Blind Angel, a novel to read or hear'),('films','Films','Two gospel films, on screen now'),('games','Games','Play one here, on the table'),('about','About','Who he is and what he does'),('invite','Invite','Ask him to come and minister'),('prayer','Prayer','Send a request in confidence'),('give','Give','Partner with the ministry')]
 # links shared before the site had separate pages still land in the right place
 OLD="const o={'#give':'/give','#contact':'/invite','#preach':'/about','#write':'/book','#film':'/films','#build':'/games','#about':'/about','#invite':'/invite','#invite-prayer':'/invite','#prayer':'/prayer'}[location.hash];if(o)location.replace(o);"
 page('','Olusola S. Adeaga','The ministry of Olusola S. Adeaga: preaching, books, gospel films and games on the power of God, the restoration of all things and the sons of God.','',f'''
@@ -82,16 +82,10 @@ page('games','Games and tools by Olusola S. Adeaga','Play Sholly Pinball in the 
 <section class="apps"><article id="pdf"><img src="/images/sholly-pdf.png" alt=""><h2>Sholly PDF</h2><p>A PDF editor for Mac, Windows and Linux.</p><a href="https://github.com/shollyp007/sholly-pdf">See Sholly PDF on GitHub</a></article>
 <article id="live"><h2>Sholly Live</h2><p>In development: a live production studio for church services and events, with switching, titles, scripture and streaming in one app.</p><a href="https://www.horebdigitalnetwork.com">See live production at Horeb Digital Network</a></article></section>''',['games'])
 
-def truth(h,p,q,c,o=''): return f'<details name="t"{o}><summary>{h}</summary><div><p>{p}</p><blockquote>“{q}”<cite>{c} (KJV)</cite></blockquote></div></details>'
 page('about','About Olusola S. Adeaga','Olusola S. Adeaga is a preacher and an apostolic and prophetic teacher in Texas, in ministry for more than thirty years.','&family=Young+Serif','''
 <section class="morning"><div class="sun"></div><div class="w me"><h1>Olusola S. Adeaga</h1>
 <div><p>Olusola S. Adeaga is a preacher and an apostolic and prophetic teacher. He lives in Texas and has been in ministry for more than thirty years.</p><p>He also writes, makes gospel films and builds games and software, so that the message can reach people who may never hear a sermon.</p></div>
-<img src="/images/olusola-edit-suite.jpg" alt="Olusola S. Adeaga at his desk in front of two monitors showing a film edit"></div></section>
-<section class="truths"><div class="w"><h2>Three truths he teaches from Scripture</h2>'''+
-truth('The manifestation of the power of God','The gospel is not words alone. God confirms His word with signs, healing and deliverance, and believers are called to walk in that same demonstration of the Spirit.','My speech and my preaching was not with enticing words of man’s wisdom, but in demonstration of the Spirit and of power.','1 Corinthians 2:4',' open')+
-truth('The restoration of all things','What was lost in the fall, God is restoring: in individuals, families, the church and the nations, as heaven’s purposes are brought to fullness on the earth.','The times of restitution of all things, which God hath spoken by the mouth of all his holy prophets since the world began.','Acts 3:21')+
-truth('The global sons of Yahweh','God is raising mature sons and daughters in every nation: people who know their Father, carry His nature and stand as agents of restoration in their generation.','For the earnest expectation of the creature waiteth for the manifestation of the sons of God.','Romans 8:19')+
-'''</div></section>
+<img src="/images/olusola-portrait.jpg" alt="Olusola S. Adeaga smiling, seated in a carved gold armchair"></div></section>
 <section class="more"><div class="w"><p>His company, <a href="https://www.horebdigitalnetwork.com">Horeb Digital Network</a>, handles film, media and live production.</p><a class="b" href="/invite">Invite to minister</a></div></section>''',['about'])
 
 page('invite','Invite Olusola S. Adeaga to minister','Invite Olusola S. Adeaga to minister at your church, conference or gathering, in any nation.','&family=Bricolage+Grotesque:wght@800&family=Gelasio:wght@400','''
