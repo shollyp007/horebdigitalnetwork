@@ -28,7 +28,7 @@ def page(slug,title,desc,font,body,js,extra='',head=''):
 <main id="main">
 {body.strip()}
 </main>
-<footer><div class="w"><p>Invitations and prayer: <a href="mailto:pastor@solaadeaga.com">pastor@solaadeaga.com</a></p><p>Films: <a href="mailto:film@solaadeaga.com">film@solaadeaga.com</a></p><div class="soc"><a href="https://www.youtube.com/@Solaadeaga">Films on YouTube</a><a href="https://www.youtube.com/@olusolaadeaga">Teaching on YouTube</a><a href="https://www.facebook.com/olusolaadeaga/">Facebook</a><a href="https://www.instagram.com/olusolaadeaga/">Instagram</a><a href="https://x.com/Solaadeaga">X</a></div><p class="end">© <span id="yr"></span> Olusola S. Adeaga</p></div></footer>
+<footer><div class="w"><p>Invitations and prayer: <a href="mailto:pastor@solaadeaga.com">pastor@solaadeaga.com</a></p><p>Films: <a href="mailto:film@solaadeaga.com">film@solaadeaga.com</a></p><div class="soc"><a href="https://www.youtube.com/@Solaadeaga">Films on YouTube</a><a href="https://www.youtube.com/@olusolaadeaga">Teaching on YouTube</a><a href="https://www.facebook.com/olusolaadeaga/">Facebook</a><a href="https://www.instagram.com/olusolaadeaga/">Instagram</a><a href="https://x.com/Solaadeaga">X</a></div><p>Company: <a href="https://www.horebdigitalnetwork.com">Horeb Digital Network</a></p><p class="end">© <span id="yr"></span> Olusola S. Adeaga</p></div></footer>
 <script src="/js/base.js"></script>
 {''.join(f'<script src="/js/{j}.js"></script>' for j in js)}
 </body></html>
