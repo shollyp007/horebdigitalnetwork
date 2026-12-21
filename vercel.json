@@ -8,6 +8,21 @@
   ],
   "redirects": [
     {
+      "source": "/games",
+      "destination": "https://www.horebdigitalnetwork.com/games",
+      "permanent": false
+    },
+    {
+      "source": "/games/",
+      "destination": "https://www.horebdigitalnetwork.com/games",
+      "permanent": false
+    },
+    {
+      "source": "/play/pinball.html",
+      "destination": "https://www.horebdigitalnetwork.com/games/pinball/",
+      "permanent": false
+    },
+    {
       "source": "/games/pinball",
       "destination": "https://www.horebdigitalnetwork.com/games/pinball/",
       "permanent": false

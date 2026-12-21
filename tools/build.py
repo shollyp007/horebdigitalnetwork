@@ -1,9 +1,9 @@
 """Builds the pages of solaadeaga.com. Run from the repo root: python3 tools/build.py
 The header, menu and footer live here once; each page has its own body, css/<page>.css and js/<page>.js."""
 import os
-NAV=[('book','Book'),('films','Films'),('games','Games'),('about','About'),('invite','Invite'),('prayer','Prayer'),('give','Give')]
+NAV=[('book','Book'),('films','Films'),('about','About'),('invite','Invite'),('prayer','Prayer'),('give','Give')]
 F='https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Instrument+Sans:wght@400..700'
-DOOR='https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@900&family=Gloock&family=Bowlby+One&family=Young+Serif&family=Bricolage+Grotesque:wght@800&family=Newsreader:wght@500&family=Alfa+Slab+One&text=BokFilmsGaeAbutInvtPryi&display=swap'
+DOOR='https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@900&family=Gloock&family=Young+Serif&family=Bricolage+Grotesque:wght@800&family=Newsreader:wght@500&family=Alfa+Slab+One&text=BokFilmsAbutInvePryG&display=swap'
 def page(slug,title,desc,font,body,js,extra='',head=''):
     nav=''.join(f'<a href="/{s}"{" aria-current=\"page\"" if s==slug else ""}>{n}</a>' for s,n in NAV)
     u=slug and '/'+slug
@@ -38,13 +38,13 @@ def page(slug,title,desc,font,body,js,extra='',head=''):
     open(p,'w').write(h)
 
 L=''.join(f'<span class="l" aria-hidden="true">{x}</span>' for x in ['Creation is','waiting for','the sons','of God.'])
-DOORS=[('book','Book','Blind Angel, a novel to read or hear'),('films','Films','Two gospel films, on screen now'),('games','Games','Play one here, on the table'),('about','About','Who he is and what he does'),('invite','Invite','Ask him to come and minister'),('prayer','Prayer','Send a request in confidence'),('give','Give','Partner with the ministry')]
+DOORS=[('book','Book','Blind Angel, a novel to read or hear'),('films','Films','Gospel films, on screen now'),('about','About','Who he is and what he does'),('invite','Invite','Ask him to come and minister'),('prayer','Prayer','Send a request in confidence'),('give','Give','Partner with the ministry')]
 # links shared before the site had separate pages still land in the right place
 OLD="const o={'#give':'/give','#contact':'/invite','#preach':'/about','#write':'/book','#film':'/films','#build':'/games','#about':'/about','#invite':'/invite','#invite-prayer':'/invite','#prayer':'/prayer'}[location.hash];if(o)location.replace(o);"
-page('','Olusola S. Adeaga','The ministry of Olusola S. Adeaga: preaching, books, gospel films and games on the power of God, the restoration of all things and the sons of God.','',f'''
+page('','Olusola S. Adeaga','The ministry of Olusola S. Adeaga: preaching, books and gospel films on the power of God, the restoration of all things and the sons of God.','',f'''
 <section id="top"><canvas id="sea" aria-hidden="true"></canvas><div class="w">
 <h1 aria-label="Creation is waiting for the sons of God.">{L}</h1>
-<p>Romans 8:19 is the heart of this ministry. Olusola S. Adeaga shares it through preaching, books, films and games.</p>
+<p>Romans 8:19 is the heart of this ministry. Olusola S. Adeaga shares it through preaching, books and films.</p>
 <div class="row"><a class="b" href="/invite">Invite to minister</a><button class="b line" id="hold" type="button">Calm the sea</button></div>
 <div class="still" id="still" role="status">Hold your pointer or finger on the light, and the sea calms.</div></div></section>
 <div class="doors">{''.join(f'<a class="{s}" href="/{s}"><i></i><b>{n}</b><span>{d}</span></a>' for s,n,d in DOORS)}</div>
@@ -59,34 +59,23 @@ page('book','Blind Angel, a novel by Olusola Adeaga','Lara is blind, pregnant an
 <div class="row"><a class="b" href="https://www.amazon.com/dp/B0DJF4QM7Y">Read it on Amazon</a><a class="b line" href="https://www.audible.com/pd/Blind-Angel-Audiobook/B0FVZTZLCY">Listen on Audible</a></div></div>
 </div></section>''',['book'])
 
-page('films','Films by Olusola S. Adeaga','Watch Ela and the trailer for Once Upon A Little Girl, gospel films by Olusola S. Adeaga. Screenings, licensing and broadcast enquiries welcome.','&family=Gloock','''
+page('films','Films by Olusola S. Adeaga','Watch Ela, The Prime Suspect and Digital Blades, and the trailer for Once Upon A Little Girl, gospel films by Olusola S. Adeaga. Screenings, licensing and broadcast enquiries welcome.','&family=Gloock','''
 <section class="house"><div class="glow" style="background-image:url(/images/film-ela.jpg)"></div>
 <div class="screen shut" id="screen"><div id="pic"><img src="/images/film-ela.jpg" alt="Poster for Ela"></div><div class="curtain"></div><div class="curtain r"></div></div>
 <div class="w bill" aria-live="polite"><div><h1 id="title">Ela</h1><p id="desc">A gospel period film, written and directed by Olusola S. Adeaga.</p></div><div class="row"><button class="b" id="playf" type="button">Play the film</button><a class="b line" id="yt" href="https://youtu.be/z5b8JrcUbAw">Open on YouTube</a></div></div>
 <div class="seats"></div></section>
 <section class="now"><div class="w"><h2>Choose a film</h2><div class="tickets">
 <button class="ticket" type="button" data-f="ela" aria-pressed="true"><img src="/images/film-ela.jpg" alt=""><span><b>Ela</b><small>Full film</small></span></button>
-<button class="ticket" type="button" data-f="girl" aria-pressed="false"><img src="/images/film-once-upon-a-little-girl.jpg" alt=""><span><b>Once Upon A Little Girl</b><small>Trailer</small></span></button></div>
+<button class="ticket" type="button" data-f="girl" aria-pressed="false"><img src="/images/film-once-upon-a-little-girl.jpg" alt=""><span><b>Once Upon A Little Girl</b><small>Trailer</small></span></button>
+<button class="ticket" type="button" data-f="suspect" aria-pressed="false"><img src="/images/film-the-prime-suspect.jpg" alt=""><span><b>The Prime Suspect</b><small>Full film</small></span></button>
+<button class="ticket" type="button" data-f="blades" aria-pressed="false"><img src="/images/film-digital-blades.jpg" alt=""><span><b>Digital Blades</b><small>Short film, 23 minutes</small></span></button></div>
 <div class="deal"><p>For screenings, licensing and broadcast, write to film@solaadeaga.com.</p><a class="b line" href="mailto:film@solaadeaga.com">Email about a film</a></div></div></section>''',['films'])
-
-page('games','Games and tools by Olusola S. Adeaga','Play Sholly Pinball in the browser, step onto the water in Ascension: The Sonship, and see Sholly PDF and Sholly Live.','&family=Bowlby+One','''
-<section class="table" id="table"><h1>Games<br>and tools</h1><div class="score"><small>Score</small><span id="pts">0</span></div>
-<a class="bump" href="#pinball" data-p="100" style="--c:var(--red);--d:clamp(118px,15vw,220px);left:62%;top:36%">Sholly<br>Pinball</a>
-<a class="bump" href="#ascension" data-p="50" style="--c:var(--blue);--d:clamp(126px,17vw,250px);left:33%;top:60%">Ascension</a>
-<a class="bump" href="#pdf" data-p="25" style="--c:var(--mag);--d:clamp(92px,11vw,160px);left:84%;top:52%">Sholly<br>PDF</a>
-<a class="bump" href="#live" data-p="25" style="--c:#24102f;--d:clamp(92px,11vw,160px);left:64%;top:77%">Sholly<br>Live</a>
-<canvas id="ball" aria-hidden="true"></canvas><p class="how">Press the table to shoot the ball. Press a bumper to open it.</p></section>
-<section class="band" id="pinball"><div class="w pin"><div class="cab" id="cab"><button type="button" id="play" aria-label="Play Sholly Pinball here"><span class="b">Play here</span></button></div><div><h2>Sholly Pinball</h2><p>A simple one-ball table to enjoy here on the page. Hold the launch button, let go, and light all ten numbers.</p></div></div></section>
-<section class="asc band" id="ascension"><div class="w"><div><h2>Ascension: The Sonship</h2><p>A discipleship game that puts you in Peter’s place on the water. A webcam reads your body and a microphone hears your voice, so you answer with your whole body.</p><p>Level 2, The Test of Faith, runs on Windows and in phone VR. Level 1 is in production in Unreal Engine.</p><a class="b" href="https://github.com/shollyp007/Ascension-Game/tree/main/Level2-Unity-VR">Get level 2 on GitHub</a></div>
-<dl><div><dt>Walk in place</dt><dd>You cross the water toward the light</dd></div><div><dt>Raise both arms</dt><dd>The shield of faith blocks the dragon’s fire</dd></div><div><dt>Breathe out slowly</dt><dd>The storm calms</dd></div><div><dt>Say “Lord, save me!”</dt><dd>You are lifted when you sink</dd></div><div><dt>Fold your hands</dt><dd>Prayer opens the first step</dd></div></dl></div></section>
-<section class="apps"><article id="pdf"><img src="/images/sholly-pdf.png" alt=""><h2>Sholly PDF</h2><p>A PDF editor for Mac, Windows and Linux.</p><a href="https://github.com/shollyp007/sholly-pdf">See Sholly PDF on GitHub</a></article>
-<article id="live"><h2>Sholly Live</h2><p>In development: a live production studio for church services and events, with switching, titles, scripture and streaming in one app.</p><a href="https://www.horebdigitalnetwork.com">See live production at Horeb Digital Network</a></article></section>''',['games'])
 
 page('about','About Olusola S. Adeaga','Olusola S. Adeaga is a preacher and an apostolic and prophetic teacher in Texas, in ministry for more than thirty years.','&family=Young+Serif','''
 <section class="morning"><div class="sun"></div><div class="w me"><h1>Olusola S. Adeaga</h1>
-<div><p>Olusola S. Adeaga is a preacher and an apostolic and prophetic teacher. He lives in Texas and has been in ministry for more than thirty years.</p><p>He also writes, makes gospel films and builds games and software, so that the message can reach people who may never hear a sermon.</p></div>
+<div><p>Olusola S. Adeaga is a preacher and an apostolic and prophetic teacher. He lives in Texas and has been in ministry for more than thirty years.</p><p>He also writes and makes gospel films, so that the message can reach people who may never hear a sermon.</p></div>
 <img src="/images/olusola-portrait.jpg" alt="Olusola S. Adeaga smiling, seated in a carved gold armchair"></div></section>
-<section class="more"><div class="w"><p>His company, <a href="https://www.horebdigitalnetwork.com">Horeb Digital Network</a>, handles film, media and live production.</p><a class="b" href="/invite">Invite to minister</a></div></section>''',['about'])
+<section class="more"><div class="w"><p>His company, <a href="https://www.horebdigitalnetwork.com">Horeb Digital Network</a>, handles film, media, live production, games and software.</p><a class="b" href="/invite">Invite to minister</a></div></section>''',['about'])
 
 page('invite','Invite Olusola S. Adeaga to minister','Invite Olusola S. Adeaga to minister at your church, conference or gathering, in any nation.','&family=Bricolage+Grotesque:wght@800&family=Gelasio:wght@400','''
 <div class="w desk"><form id="invite"><h1>Invite to minister</h1><p>If this message would serve your church or gathering, in any nation, you are welcome to write. Your letter takes shape as you fill this in.</p>
@@ -103,6 +92,6 @@ page('prayer','Send a prayer request','Send a prayer request to Olusola S. Adeag
 
 Z='https://enroll.zellepay.com/qr-codes?data=eyJuYW1lIjoiT0xVU09MQSBBREVBR0EiLCJhY3Rpb24iOiJwYXltZW50IiwidG9rZW4iOiJob3JlYmRpZ2l0YWwifQ=='
 page('give','Give to the ministry of Olusola S. Adeaga','Partner with the ministry of Olusola S. Adeaga through PayPal or Zelle.','&family=Alfa+Slab+One',f'''
-<section class="field"><canvas id="wheat" aria-hidden="true"></canvas><div class="w"><h1>Partner with the ministry</h1><p>Giving helps carry the gospel to the nations through preaching, teaching, books, films and games.</p></div></section>
+<section class="field"><canvas id="wheat" aria-hidden="true"></canvas><div class="w"><h1>Partner with the ministry</h1><p>Giving helps carry the gospel to the nations through preaching, teaching, books and films.</p></div></section>
 <section class="w ways"><div><h2>PayPal</h2><p>Give from your PayPal account.</p><a class="b" href="https://www.paypal.com/paypalme/solaadeaga">Give with PayPal</a></div>
 <div class="zelle"><img src="/images/zelle-qr.png" width="780" height="780" alt="QR code for giving by Zelle to @horebdigital"><div><h2>Zelle</h2><p>Scan this code in your bank’s app, or send to <b>@horebdigital</b>. The name shown should be Olusola Adeaga.</p><p><a href="{Z}">On your phone? Open the Zelle link</a></p></div></div></section>''',['give'])
