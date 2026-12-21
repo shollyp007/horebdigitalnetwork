@@ -28,7 +28,7 @@ def page(slug,title,desc,font,body,js,extra='',head=''):
 <main id="main">
 {body.strip()}
 </main>
-<footer><div class="w"><p>Invitations and prayer: <a href="mailto:pastor@solaadeaga.com">pastor@solaadeaga.com</a></p><p>Films: <a href="mailto:film@solaadeaga.com">film@solaadeaga.com</a></p><div class="soc"><a href="https://www.facebook.com/olusolaadeaga/">Facebook</a><a href="https://www.instagram.com/olusolaadeaga/">Instagram</a><a href="https://x.com/Solaadeaga">X</a></div><p class="end">© <span id="yr"></span> Olusola S. Adeaga</p></div></footer>
+<footer><div class="w"><p>Invitations and prayer: <a href="mailto:pastor@solaadeaga.com">pastor@solaadeaga.com</a></p><p>Films: <a href="mailto:film@solaadeaga.com">film@solaadeaga.com</a></p><div class="soc"><a href="https://www.youtube.com/@Solaadeaga">Films on YouTube</a><a href="https://www.youtube.com/@olusolaadeaga">Teaching on YouTube</a><a href="https://www.facebook.com/olusolaadeaga/">Facebook</a><a href="https://www.instagram.com/olusolaadeaga/">Instagram</a><a href="https://x.com/Solaadeaga">X</a></div><p class="end">© <span id="yr"></span> Olusola S. Adeaga</p></div></footer>
 <script src="/js/base.js"></script>
 {''.join(f'<script src="/js/{j}.js"></script>' for j in js)}
 </body></html>
@@ -70,7 +70,7 @@ page('films','Films by Olusola S. Adeaga','Watch Ela, The Prime Suspect, Digital
 <button class="ticket" type="button" data-f="suspect" aria-pressed="false"><img src="/images/film-the-prime-suspect.jpg" alt=""><span><b>The Prime Suspect</b><small>Full film</small></span></button>
 <button class="ticket" type="button" data-f="blades" aria-pressed="false"><img src="/images/film-digital-blades.jpg" alt=""><span><b>Digital Blades</b><small>Short film, 23 minutes</small></span></button>
 <button class="ticket" type="button" data-f="wool" aria-pressed="false"><img src="/images/film-dirty-wool.jpg" alt=""><span><b>Dirty Wool</b><small>Short film, 28 minutes</small></span></button></div>
-<div class="deal"><p>For screenings, licensing and broadcast, write to film@solaadeaga.com.</p><a class="b line" href="mailto:film@solaadeaga.com">Email about a film</a></div></div></section>''',['films'])
+<div class="deal"><p>For screenings, licensing and broadcast, write to film@solaadeaga.com.</p><div class="row"><a class="b" href="https://www.youtube.com/@Solaadeaga">See the film channel</a><a class="b line" href="mailto:film@solaadeaga.com">Email about a film</a></div></div></div></section>''',['films'])
 
 page('about','About Olusola S. Adeaga','Olusola S. Adeaga is a preacher and an apostolic and prophetic teacher in Texas, in ministry for more than thirty years.','&family=Young+Serif','''
 <section class="morning"><div class="sun"></div><div class="w me"><h1>Olusola S. Adeaga</h1>

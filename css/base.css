@@ -37,7 +37,7 @@ nav a:hover,nav a[aria-current]{border-color:var(--ha)}
 #menu{display:none}
 footer{background:var(--hb);color:var(--hf);padding-block:44px 28px}
 footer .w{display:flex;flex-wrap:wrap;gap:18px 48px;justify-content:space-between;align-items:baseline}
-footer p{margin:0}footer .soc{display:flex;gap:22px}footer a{display:inline-block;padding:6px 0}
+footer p{margin:0}footer .soc{display:flex;flex-wrap:wrap;gap:0 22px}footer a{display:inline-block;padding:6px 0}
 footer .end{flex-basis:100%;font-size:15px}
 label{display:block;font-weight:600;margin-bottom:18px}
 input,textarea,select{display:block;width:100%;margin-top:6px;font:17px "Instrument Sans",sans-serif;min-height:52px;padding:12px 14px;border:2px solid currentColor;border-radius:3px;background:#fffdf4;color:var(--ink)}
