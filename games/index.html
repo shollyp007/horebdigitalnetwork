@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Games and tools by Olusola S. Adeaga</title>
+<meta name="description" content="Play Sholly Pinball in the browser, step onto the water in Ascension: The Sonship, and see Sholly PDF and Sholly Live.">
+<link rel="canonical" href="https://www.solaadeaga.com/games">
+<link rel="icon" href="/images/icon.jpg">
+<script>try{const f=(sessionStorage.getItem('from')||'50% 50%').split(' '),s=document.documentElement.style;s.setProperty('--vx',f[0]);s.setProperty('--vy',f[1])}catch{}</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Instrument+Sans:wght@400..700&family=Bowlby+One&display=swap">
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/games.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="w"><b><a href="/">Olusola S. Adeaga</a></b><button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav" aria-label="Main"><a href="/book">Book</a><a href="/films">Films</a><a href="/games" aria-current="page">Games</a><a href="/about">About</a><a href="/invite">Invite</a><a href="/prayer">Prayer</a><a href="/give">Give</a></nav></div></header>
+<main id="main">
+<section class="table" id="table"><h1>Games<br>and tools</h1><div class="score"><small>Score</small><span id="pts">0</span></div>
+<a class="bump" href="#pinball" data-p="100" style="--c:var(--red);--d:clamp(118px,15vw,220px);left:62%;top:36%">Sholly<br>Pinball</a>
+<a class="bump" href="#ascension" data-p="50" style="--c:var(--blue);--d:clamp(126px,17vw,250px);left:33%;top:60%">Ascension</a>
+<a class="bump" href="#pdf" data-p="25" style="--c:var(--mag);--d:clamp(92px,11vw,160px);left:84%;top:52%">Sholly<br>PDF</a>
+<a class="bump" href="#live" data-p="25" style="--c:#24102f;--d:clamp(92px,11vw,160px);left:64%;top:77%">Sholly<br>Live</a>
+<canvas id="ball" aria-hidden="true"></canvas><p class="how">Press the table to shoot the ball. Press a bumper to open it.</p></section>
+<section class="band" id="pinball"><div class="w pin"><div class="cab" id="cab"><button type="button" id="play" aria-label="Play Sholly Pinball here"><span class="b">Play here</span></button></div><div><h2>Sholly Pinball</h2><p>A simple one-ball table to enjoy here on the page. Hold the launch button, let go, and light all ten numbers.</p></div></div></section>
+<section class="asc band" id="ascension"><div class="w"><div><h2>Ascension: The Sonship</h2><p>A discipleship game that puts you in Peter’s place on the water. A webcam reads your body and a microphone hears your voice, so you answer with your whole body.</p><p>Level 2, The Test of Faith, runs on Windows and in phone VR. Level 1 is in production in Unreal Engine.</p><a class="b" href="https://github.com/shollyp007/Ascension-Game/tree/main/Level2-Unity-VR">Get level 2 on GitHub</a></div>
+<dl><div><dt>Walk in place</dt><dd>You cross the water toward the light</dd></div><div><dt>Raise both arms</dt><dd>The shield of faith blocks the dragon’s fire</dd></div><div><dt>Breathe out slowly</dt><dd>The storm calms</dd></div><div><dt>Say “Lord, save me!”</dt><dd>You are lifted when you sink</dd></div><div><dt>Fold your hands</dt><dd>Prayer opens the first step</dd></div></dl></div></section>
+<section class="apps"><article id="pdf"><img src="/images/sholly-pdf.png" alt=""><h2>Sholly PDF</h2><p>A PDF editor for Mac, Windows and Linux.</p><a href="https://github.com/shollyp007/sholly-pdf">See Sholly PDF on GitHub</a></article>
+<article id="live"><h2>Sholly Live</h2><p>In development: a live production studio for church services and events, with switching, titles, scripture and streaming in one app.</p><a href="https://www.horebdigitalnetwork.com">See live production at Horeb Digital Network</a></article></section>
+</main>
+<footer><div class="w"><p>Invitations and prayer: <a href="mailto:pastor@solaadeaga.com">pastor@solaadeaga.com</a></p><p>Films: <a href="mailto:film@solaadeaga.com">film@solaadeaga.com</a></p><div class="soc"><a href="https://www.facebook.com/olusolaadeaga/">Facebook</a><a href="https://www.instagram.com/olusolaadeaga/">Instagram</a><a href="https://x.com/Solaadeaga">X</a></div><p class="end">© <span id="yr"></span> Olusola S. Adeaga</p></div></footer>
+<script src="/js/base.js"></script>
+<script src="/js/games.js"></script>
+</body></html>

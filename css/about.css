@@ -1,0 +1,21 @@
+:root{--d:0;--hb:#0f2347;--hf:#f3f7ff;--ha:#fbc887;--navy:#0f2347}
+body{background:#fff3dc;color:var(--navy)}
+h1,h2,h3{font-family:"Young Serif",serif;font-weight:400;letter-spacing:-.015em}
+.morning{position:relative;background:linear-gradient(#4a73b8,#8db0df 30%,#c9d9ec 52%,#fbdcae 78%,#fff3dc);overflow:hidden;isolation:isolate}
+.sun{position:absolute;left:max(0px,calc(50vw - 640px));top:0;width:min(44vw,560px);aspect-ratio:1;border-radius:50%;translate:8% calc(70vh - var(--d)*44vh);background:radial-gradient(circle,#fff8e2 0 38%,#ffe3a6 60%,#ffd48a00 71%);z-index:-1}
+.me{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px 6vw;align-items:end;padding-top:clamp(44px,8vh,100px)}
+.me h1{font-size:clamp(46px,7.6vw,118px);line-height:.95;color:#fff;grid-column:1/-1}
+.me img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:46% 50%;border-radius:999px 999px 0 0}
+.me div{padding-bottom:40px;font-size:clamp(19px,1.6vw,23px)}
+.truths{padding-block:clamp(60px,9vw,130px)}
+.truths h2{font-size:clamp(34px,4.6vw,66px);max-width:16ch;margin-bottom:44px}
+details{border-top:2px solid var(--navy)}details:last-of-type{border-bottom:2px solid var(--navy)}
+summary{list-style:none;cursor:pointer;padding:26px 60px 26px 0;position:relative;font:400 clamp(25px,3.4vw,48px)/1.08 "Young Serif",serif}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:8px;top:50%;width:26px;height:26px;margin-top:-13px;border-radius:50%;border:3px solid var(--navy);transition:.3s}
+details[open] summary::after{background:#ffc25e;box-shadow:0 0 0 9px #ffc25e55}
+details>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 5vw;padding:4px 0 38px;font-size:19px}
+blockquote{margin:0;font:400 clamp(21px,1.9vw,27px)/1.35 "Young Serif",serif}cite{display:block;font:500 17px "Instrument Sans",sans-serif;margin-top:12px}
+.more{background:var(--navy);color:#f3f7ff;padding-block:64px}.more .w{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 40px;align-items:center}.more p{font-size:21px;margin:0}
+.truths :focus-visible{outline-color:var(--navy)}
+@media(max-width:860px){.me,details>div,.more .w{grid-template-columns:minmax(0,1fr)}.me img{order:3;max-width:420px}.me div{padding-bottom:0}.morning{background:linear-gradient(#6f96d2,#a9c6ea 22%,#d5e2f0 50%,#fbdcae 80%,#fff3dc)}.sun{width:78vw;translate:30% calc(66vh - var(--d)*50vh)}}

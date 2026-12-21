@@ -1,0 +1,12 @@
+:root{--hb:#33250a;--hf:#fff6db;--ha:#ffd35c;--ink:#33250a}
+body{background:#ffd35c;color:#33250a}
+h1{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(46px,6.4vw,100px);letter-spacing:-.035em;line-height:.92;margin-bottom:20px}
+.desk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px 6vw;padding-block:clamp(40px,6vw,84px) clamp(60px,8vw,110px)}
+.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px;margin-top:30px}
+.b{background:radial-gradient(circle 120px at var(--x) var(--y),#8a6a25,#8a6a2500),#33250a;color:#ffe9ab}
+.letter{position:sticky;top:92px;align-self:start;background:#fffdf4;padding:clamp(26px,3.6vw,56px);min-height:min(640px,76vh);rotate:1.4deg;font:400 clamp(18px,1.45vw,21px)/1.62 Gelasio,Georgia,serif;box-shadow:0 2px 0 #d9b24a,0 26px 44px -18px #6b4c0077;background-image:linear-gradient(#0000 calc(33.3% - 1px),#33250a14 33.3%,#0000 calc(33.3% + 7px),#0000 calc(66.6% - 1px),#33250a14 66.6%,#0000 calc(66.6% + 7px))}
+.letter p{margin:0 0 1.1em;overflow-wrap:anywhere;white-space:pre-line}.letter .when{text-align:right}
+.letter mark{background:#ffe9a6;color:inherit;padding:0 .15em}.letter em{font-style:normal;color:#7a6638;border-bottom:2px dotted #b89a4e}
+.pr{margin-top:34px;font-size:18px}
+:focus-visible{outline-color:#33250a}
+@media(max-width:860px){.desk,.g{grid-template-columns:minmax(0,1fr)}.letter{position:static;min-height:0}}

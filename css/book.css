@@ -1,0 +1,25 @@
+:root{--hb:#000;--hf:#f4eeda;--ha:#f5c81c;--light:#f5c81c}
+body{background:#000;color:#f4eeda}
+h1,h2{font-family:"Sofia Sans Extra Condensed",sans-serif;font-weight:900;color:#f5c81c;letter-spacing:0}
+.dark{position:relative;height:calc(100svh - 60px);min-height:560px;overflow:hidden;cursor:crosshair}
+.dark canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
+.dark .w{position:relative;pointer-events:none;padding-top:clamp(28px,6vh,64px)}
+.dark h1{font-size:clamp(92px,19vw,300px);line-height:.78;margin-left:-.02em}
+.dark p{font-size:clamp(19px,1.8vw,25px);margin-top:26px;max-width:34ch}
+.story{background:#b8a24a;color:#171305}
+.story .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 5vw;align-items:center}
+.story h2{color:#171305;font-size:clamp(52px,7vw,104px);line-height:.88;margin-bottom:28px}
+.story p{font-size:20px}
+.story .b{background:radial-gradient(circle 120px at var(--x) var(--y),#5b5020,#5b502000),#171305;color:#f5c81c}
+.story .b.line{background:none;color:#171305}
+.stage{height:clamp(420px,50vw,660px);perspective:1600px;display:grid;place-items:center;cursor:grab;touch-action:pan-y}
+.stage:active{cursor:grabbing}
+.book{--h:min(74vw,42vw + 60px,540px);--W:calc(var(--h)*.687);--T:calc(var(--h)*.1);position:relative;width:var(--W);height:var(--h);transform-style:preserve-3d;transform:rotateX(4deg) rotateY(var(--r,32deg));transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.book.drag{transition:none}.book div{position:absolute;inset:0;background-size:100% 100%;backface-visibility:hidden}
+.front{transform:translateZ(calc(var(--T)/2));background-image:url(/images/blind-angel-cover.jpg)}
+.back{transform:rotateY(180deg) translateZ(calc(var(--T)/2));background-image:url(/images/book-back.jpg)}
+.book .spine{width:var(--T);left:calc(50% - var(--T)/2);right:auto;transform:rotateY(-90deg) translateZ(calc(var(--W)/2));background-image:url(/images/book-spine.jpg)}
+.book .edge{width:var(--T);left:calc(50% - var(--T)/2);right:auto;transform:rotateY(90deg) translateZ(calc(var(--W)/2));background:repeating-linear-gradient(90deg,#efe6d2 0 1px,#cfc3a8 1px 3px)}
+.turn{justify-content:center}.turn button{background:none;border:0;color:inherit;font:600 16px "Instrument Sans",sans-serif;min-height:44px;padding:0 14px;cursor:pointer;border-bottom:3px solid transparent}.turn button[aria-pressed=true]{border-color:#171305}
+.story :focus-visible{outline-color:#171305}
+@media(max-width:860px){.story .w{grid-template-columns:minmax(0,1fr)}.book{--h:min(100vw,440px)}}

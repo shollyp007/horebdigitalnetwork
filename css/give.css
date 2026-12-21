@@ -1,0 +1,12 @@
+:root{--hb:#0d3a26;--hf:#fdf3d3;--ha:#e9b53f;--light:#efbe4c}
+body{background:#14512f;color:#fdf3d3}
+h1,h2{font-family:"Alfa Slab One",serif;font-weight:400;letter-spacing:-.005em}
+.field{position:relative;height:clamp(520px,76svh,780px);overflow:hidden;background:linear-gradient(#bfe0d2,#f7e7b4 70%);color:#0d3a26}
+.field canvas{position:absolute;inset:0;width:100%;height:100%}
+.field .w{position:relative;padding-top:clamp(32px,6vh,68px);pointer-events:none}
+.field h1{font-size:clamp(42px,6.6vw,104px);line-height:.96;max-width:11ch}
+.field p{font-size:clamp(18px,1.6vw,22px);margin-top:18px;max-width:38ch;font-weight:550}
+.ways{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:48px 7vw;padding-block:clamp(56px,7vw,100px)}
+.ways h2{font-size:clamp(34px,4.2vw,62px);margin-bottom:18px}.ways p{font-size:19px}
+.zelle{display:flex;flex-wrap:wrap;gap:28px;align-items:center}.zelle img{width:260px;max-width:100%;height:auto}.zelle>div{flex:1 1 220px}
+@media(max-width:860px){.ways{grid-template-columns:minmax(0,1fr)}}
