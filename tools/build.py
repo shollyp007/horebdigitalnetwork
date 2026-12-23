@@ -5,7 +5,7 @@ NAV=[('about','About'),('book','Book'),('films','Films'),('invite','Invite'),('p
 F='https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Instrument+Sans:wght@400..700'
 DOOR='https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@900&family=Gloock&family=Young+Serif&family=Bricolage+Grotesque:wght@800&family=Newsreader:wght@500&family=Alfa+Slab+One&text=BokFilmsAbutInvePryG&display=swap'
 def page(slug,title,desc,font,body,js,extra='',head=''):
-    nav=''.join(f'<a href="/{s}"{" aria-current=\"page\"" if s==slug else ""}>{n}</a>' for s,n in NAV)
+    nav=''.join(f'<a href="/{s}"{" aria-current=\"page\"" if s==slug else ""}{" class=\"give\"" if s=="give" else ""}>{n}</a>' for s,n in NAV)
     u=slug and '/'+slug
     h=f'''<!DOCTYPE html>
 <html lang="en">
@@ -24,11 +24,11 @@ def page(slug,title,desc,font,body,js,extra='',head=''):
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header><div class="w"><b><a href="/">Olusola S. Adeaga</a></b><button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav" aria-label="Main">{nav}</nav></div></header>
+<header><div class="w"><b><a href="/">Olusola S. Adeaga</a></b><a class="hgive" href="/give">Give</a><button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav" aria-label="Main">{nav}</nav></div></header>
 <main id="main">
 {body.strip()}
 </main>
-<footer><div class="w"><p>Invitations and prayer: <a href="mailto:pastor@solaadeaga.com">pastor@solaadeaga.com</a></p><p>Films: <a href="mailto:film@solaadeaga.com">film@solaadeaga.com</a></p><div class="soc"><a href="https://www.youtube.com/@Solaadeaga">Films on YouTube</a><a href="https://www.youtube.com/@olusolaadeaga">Teaching on YouTube</a><a href="https://www.facebook.com/olusolaadeaga/">Facebook</a><a href="https://www.instagram.com/olusolaadeaga/">Instagram</a><a href="https://x.com/Solaadeaga">X</a></div><p>Company: <a href="https://www.horebdigitalnetwork.com">Horeb Digital Network</a></p><p class="end">© <span id="yr"></span> Olusola S. Adeaga</p></div></footer>
+<footer><div class="w"><p>Invitations and prayer: <a href="mailto:pastor@solaadeaga.com">pastor@solaadeaga.com</a></p><p>Films: <a href="mailto:film@solaadeaga.com">film@solaadeaga.com</a></p><div class="soc"><a href="https://www.youtube.com/@Solaadeaga">Films on YouTube</a><a href="https://www.youtube.com/@olusolaadeaga">Teaching on YouTube</a><a href="https://www.facebook.com/olusolaadeaga/">Facebook</a><a href="https://www.instagram.com/olusolaadeaga/">Instagram</a><a href="https://x.com/Solaadeaga">X</a></div><p>Company: <a href="https://www.horebdigitalnetwork.com">Horeb Digital Network</a></p><p><a class="fgive" href="/give">Give to the ministry</a></p><p class="end">© <span id="yr"></span> Olusola S. Adeaga</p></div></footer>
 <script src="/js/base.js"></script>
 {''.join(f'<script src="/js/{j}.js"></script>' for j in js)}
 </body></html>
@@ -45,7 +45,7 @@ page('','Olusola S. Adeaga','The ministry of Olusola S. Adeaga: preaching, books
 <section id="top"><canvas id="sea" aria-hidden="true"></canvas><div class="w">
 <h1 aria-label="Creation is waiting for the sons of God.">{L}</h1>
 <p>Romans 8:19 is the heart of this ministry. Olusola S. Adeaga shares it through preaching, books and films.</p>
-<div class="row"><a class="b" href="/invite">Invite to minister</a><button class="b line" id="hold" type="button">Calm the sea</button></div>
+<div class="row"><a class="b" href="/invite">Invite to minister</a><a class="b line" href="/give">Partner with us</a><button class="b line" id="hold" type="button">Calm the sea</button></div>
 <div class="still" id="still" role="status">Hold your pointer or finger on the light, and the sea calms.</div></div></section>
 <div class="doors">{''.join(f'<a class="{s}" href="/{s}"><i></i><b>{n}</b><span>{d}</span></a>' for s,n,d in DOORS)}</div>
 ''',['sea'],f'\n<link rel="stylesheet" href="{DOOR}">',OLD)
@@ -70,7 +70,8 @@ page('films','Films by Olusola S. Adeaga','Watch Ela, The Prime Suspect, Digital
 <button class="ticket" type="button" data-f="suspect" aria-pressed="false"><img src="/images/film-the-prime-suspect.jpg" alt=""><span><b>The Prime Suspect</b><small>Full film</small></span></button>
 <button class="ticket" type="button" data-f="blades" aria-pressed="false"><img src="/images/film-digital-blades.jpg" alt=""><span><b>Digital Blades</b><small>Short film, 23 minutes</small></span></button>
 <button class="ticket" type="button" data-f="wool" aria-pressed="false"><img src="/images/film-dirty-wool.jpg" alt=""><span><b>Dirty Wool</b><small>Short film, 28 minutes</small></span></button></div>
-<div class="deal"><p>For screenings, licensing and broadcast, write to film@solaadeaga.com.</p><div class="row"><a class="b" href="https://www.youtube.com/@Solaadeaga">See the film channel</a><a class="b line" href="mailto:film@solaadeaga.com">Email about a film</a></div></div></div></section>''',['films'])
+<div class="deal"><p>For screenings, licensing and broadcast, write to film@solaadeaga.com.</p><div class="row"><a class="b" href="https://www.youtube.com/@Solaadeaga">See the film channel</a><a class="b line" href="mailto:film@solaadeaga.com">Email about a film</a></div></div></div></section>
+<section class="more-stories"><div class="w"><p class="k">Thank you for watching</p><h2>Help us tell more stories</h2><p>Many more stories are waiting to be told. Your support brings them to the screen.</p><a class="b" href="/give">Partner with us</a></div></section>''',['films'])
 
 page('about','About Olusola S. Adeaga','Olusola S. Adeaga was born in Ibadan, trained for missions in Ghana and for film in Jos, and has preached for more than thirty years. He lives in Texas.','&family=Young+Serif','''
 <section class="morning"><div class="sun"></div><div class="w me"><h1>Olusola S. Adeaga</h1>
@@ -114,7 +115,13 @@ page('prayer','Send a prayer request','Send a prayer request to Olusola S. Adeag
 <button class="b" type="submit">Continue in email</button><div class="note" id="pr-note" role="status"></div></form></div></section>''',['prayer'])
 
 Z='https://enroll.zellepay.com/qr-codes?data=eyJuYW1lIjoiT0xVU09MQSBBREVBR0EiLCJhY3Rpb24iOiJwYXltZW50IiwidG9rZW4iOiJob3JlYmRpZ2l0YWwifQ=='
-page('give','Give to the ministry of Olusola S. Adeaga','Partner with the ministry of Olusola S. Adeaga through PayPal or Zelle.','&family=Alfa+Slab+One',f'''
-<section class="field"><canvas id="wheat" aria-hidden="true"></canvas><div class="w"><h1>Partner with the ministry</h1><p>Giving helps carry the gospel to the nations through preaching, teaching, books and films.</p></div></section>
-<section class="w ways"><div><h2>PayPal</h2><p>Give from your PayPal account.</p><a class="b" href="https://www.paypal.com/paypalme/solaadeaga">Give with PayPal</a></div>
-<div class="zelle"><img src="/images/zelle-qr.png" width="780" height="780" alt="QR code for giving by Zelle to @horebdigital"><div><h2>Zelle</h2><p>Scan this code in your bank’s app, or send to <b>@horebdigital</b>. The name shown should be Olusola Adeaga.</p><p><a href="{Z}">On your phone? Open the Zelle link</a></p></div></div></section>''',['give'])
+page('give','Give to the ministry of Olusola S. Adeaga','Partner with the ministry and films of Olusola S. Adeaga through PayPal, Zelle or a Naira bank transfer.','&family=Alfa+Slab+One',f'''
+<section class="field"><canvas id="wheat" aria-hidden="true"></canvas><div class="w"><h1>Partner with the ministry</h1><p>Giving helps carry the gospel to the nations through preaching, teaching, books and films. Many more stories are waiting to be filmed, and your gift helps bring them to the screen.</p></div></section>
+<section class="w ways">
+<div class="way"><h2>PayPal</h2><p>Give from your PayPal account or a card, from anywhere in the world.</p><a class="b" href="https://www.paypal.com/paypalme/solaadeaga">Give with PayPal</a></div>
+<div class="way zelle"><img src="/images/zelle-qr.png" width="780" height="780" alt="QR code for giving by Zelle to @horebdigital"><div><h2>Zelle</h2><p>From a US bank, scan this code in your bank’s app, or send to <b>@horebdigital</b>. The name shown should be Olusola Adeaga.</p><div class="row"><button class="b line copy" type="button" data-copy="@horebdigital">Copy @horebdigital</button></div><p class="small"><a href="{Z}">On your phone? Open the Zelle link</a></p></div></div>
+<div class="way naira"><h2>From Nigeria</h2><p>Send a Naira transfer to this account.</p>
+<dl><div><dt>Bank</dt><dd>Ecobank</dd></div><div><dt>Account name</dt><dd>Horeb Digital Network Ltd</dd></div><div><dt>Account number</dt><dd class="num">2962052544</dd></div></dl>
+<button class="b line copy" type="button" data-copy="2962052544">Copy account number</button></div>
+<p class="done" role="status" aria-live="polite"></p>
+</section>''',['give'])

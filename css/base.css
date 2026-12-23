@@ -48,3 +48,11 @@ textarea{min-height:140px;resize:vertical}
 nav{display:none;position:fixed;inset:60px 0 0;background:var(--hb);flex-direction:column;gap:0;padding:12px max(4.5vw,18px);overflow-y:auto}
 .open nav{display:flex}.open{overflow:hidden}
 nav a{font:750 clamp(30px,6.2svh,44px)/1 Anybody,sans-serif;padding:14px 0;align-self:flex-start}}
+/* give: a gold button in the header on every page, and on phones beside Menu */
+nav a.give{align-self:center;padding:9px 18px;border:0;border-radius:3px;background:var(--light);color:#1c1503;font-weight:650}
+nav a.give:hover,nav a.give[aria-current]{background:#fff3c4;border:0}
+.hgive{display:none}
+footer .fgive{color:var(--ha);font-weight:650}
+@media(max-width:860px){header .w>b{margin-right:auto}
+.hgive{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:3px;background:var(--light);color:#1c1503;font:650 16px "Instrument Sans",sans-serif;text-decoration:none}
+nav a.give{display:none}}

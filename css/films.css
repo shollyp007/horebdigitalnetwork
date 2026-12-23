@@ -23,3 +23,10 @@ h1,h2{font-family:Gloock,serif;font-weight:400;letter-spacing:-.01em}
 @media(max-width:860px){.bill,.deal,.tickets{grid-template-columns:minmax(0,1fr)}.bill .row{justify-self:start}.screen{width:92vw;min-width:0}.curtain{background-size:auto}}
 .playing{--c:0}.shut{--c:1.02}
 @media(min-width:1100px){.tickets{grid-template-columns:repeat(6,minmax(0,1fr))}.ticket{grid-column:span 3}.ticket:nth-child(n+3){grid-column:span 2}.ticket:nth-child(n+3) b{font-size:26px}}
+/* support band, echoing the card at the end of the films */
+.more-stories{position:relative;overflow:hidden;padding-block:clamp(80px,11vw,160px);text-align:center;color:#fbe7c2;background:radial-gradient(ellipse 60% 70% at 50% 50%,#4a3210,#120b03 75%)}
+.more-stories::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle 2px,#ffd98acc 40%,#ffd98a00) 0 0/97px 83px,radial-gradient(circle 1.5px,#ffe9b0aa 40%,#ffe9b000) 31px 47px/131px 109px;opacity:.7}
+.more-stories .w{position:relative;display:flex;flex-direction:column;align-items:center}
+.more-stories .k{font-style:italic;font-size:clamp(20px,2vw,26px);margin:0 0 10px;opacity:.9}
+.more-stories h2{font-family:Gloock,serif;font-weight:400;color:#f2c46b;font-size:clamp(40px,6vw,88px);margin-bottom:22px}
+.more-stories p{font-size:clamp(18px,1.6vw,22px);max-width:40ch;margin:0 0 30px}

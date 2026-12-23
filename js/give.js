@@ -12,3 +12,13 @@ cv.parentElement.addEventListener('pointermove',e=>{const r=cv.getBoundingClient
 new IntersectionObserver(([e])=>seen=e.isIntersecting).observe(cv);
 if(!still)(function loop(t){requestAnimationFrame(loop);if(!seen||document.hidden)return;for(const s of S){s.v+=-s.b*.02;s.v*=.94;s.b=Math.max(-.9,Math.min(.9,s.b+s.v));}draw(t/1000);})(0);
 }
+// copy buttons for the Zelle tag and the Naira account number
+{
+const out=document.querySelector('.done');
+for(const b of document.querySelectorAll('.copy'))b.addEventListener('click',async()=>{
+ const v=b.dataset.copy,label=b.textContent;
+ try{await navigator.clipboard.writeText(v);}catch{const t=document.createElement('textarea');t.value=v;document.body.append(t);t.select();try{document.execCommand('copy')}catch{}t.remove();}
+ b.textContent='Copied';b.classList.add('ok');if(out)out.textContent=v+' copied.';
+ setTimeout(()=>{b.textContent=label;b.classList.remove('ok');},2200);
+});
+}

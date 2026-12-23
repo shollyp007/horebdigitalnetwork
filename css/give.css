@@ -5,8 +5,18 @@ h1,h2{font-family:"Alfa Slab One",serif;font-weight:400;letter-spacing:-.005em}
 .field canvas{position:absolute;inset:0;width:100%;height:100%}
 .field .w{position:relative;padding-top:clamp(32px,6vh,68px);pointer-events:none}
 .field h1{font-size:clamp(42px,6.6vw,104px);line-height:.96;max-width:11ch}
-.field p{font-size:clamp(18px,1.6vw,22px);margin-top:18px;max-width:38ch;font-weight:550}
-.ways{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:48px 7vw;padding-block:clamp(56px,7vw,100px)}
-.ways h2{font-size:clamp(34px,4.2vw,62px);margin-bottom:18px}.ways p{font-size:19px}
-.zelle{display:flex;flex-wrap:wrap;gap:28px;align-items:center}.zelle img{width:260px;max-width:100%;height:auto}.zelle>div{flex:1 1 220px}
+.field p{font-size:clamp(18px,1.6vw,22px);margin-top:18px;max-width:42ch;font-weight:550}
+.ways{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.35fr) minmax(0,1fr);gap:48px 5vw;padding-block:clamp(56px,7vw,100px);align-items:start}
+.ways h2{font-size:clamp(32px,3.4vw,54px);margin-bottom:18px}.ways p{font-size:19px}
+.way{padding-top:22px;border-top:3px solid #efbe4c}
+.zelle{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}.zelle img{width:220px;max-width:100%;height:auto;border-radius:4px}.zelle>div{flex:1 1 220px}
+.small{font-size:16px!important;margin-top:14px}
+.naira dl{margin:0 0 22px;display:grid;gap:12px}
+.naira dl div{display:grid;gap:2px}
+.naira dt{font-size:14px;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.naira dd{margin:0;font-size:21px;font-weight:650}
+.naira .num{font-family:"Alfa Slab One",serif;font-weight:400;font-size:clamp(28px,2.6vw,38px);letter-spacing:.06em;color:#ffd978}
+.copy.ok{box-shadow:inset 0 0 0 2px #ffd978;color:#ffd978}
+.done{grid-column:1/-1;min-height:1.6em;margin:0;font-weight:600}
+@media(max-width:1100px){.ways{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.zelle{grid-column:1/-1}}
 @media(max-width:860px){.ways{grid-template-columns:minmax(0,1fr)}}
