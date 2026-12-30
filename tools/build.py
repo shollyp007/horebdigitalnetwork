@@ -59,7 +59,7 @@ page('book','Blind Angel, a novel by Olusola Adeaga','Lara is blind, pregnant an
 <div class="row"><a class="b" href="https://www.amazon.com/dp/B0DJF4QM7Y">Read it on Amazon</a><a class="b line" href="https://www.audible.com/pd/Blind-Angel-Audiobook/B0FVZTZLCY">Listen on Audible</a></div></div>
 </div></section>''',['book'])
 
-page('films','Films by Olusola S. Adeaga','Watch Ela, The Prime Suspect, Digital Blades and Dirty Wool, and the trailer for Once Upon A Little Girl, gospel films by Olusola S. Adeaga. Screenings, licensing and broadcast enquiries welcome.','&family=Gloock','''
+page('films','Films by Olusola S. Adeaga','Watch Ela, Once Upon A Little Girl, The Prime Suspect, Digital Blades and Dirty Wool, gospel films by Olusola S. Adeaga. Screenings, licensing and broadcast enquiries welcome.','&family=Gloock','''
 <section class="house"><div class="glow" style="background-image:url(/images/film-ela.jpg)"></div>
 <div class="screen shut" id="screen"><div id="pic"><img src="/images/film-ela.jpg" alt="Poster for Ela"></div><div class="curtain"></div><div class="curtain r"></div></div>
 <div class="w bill" aria-live="polite"><div><h1 id="title">Ela</h1><p id="desc">A gospel period film, written and directed by Olusola S. Adeaga.</p></div><div class="row"><button class="b" id="playf" type="button">Play the film</button><a class="b line" id="yt" href="https://youtu.be/z5b8JrcUbAw">Open on YouTube</a></div></div>
